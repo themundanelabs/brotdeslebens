@@ -4,18 +4,18 @@ import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 import { MapContainer, Marker, Popup, TileLayer, useMap } from "react-leaflet";
 import { api } from "../../api/client";
-import { usePoll } from "../../hooks/usePoll";
+import { useSelection } from "../../hooks/useSelection";
 import type { Event, MapLocation } from "../../types";
 import { PublicHeader } from "../components/PublicHeader";
 import { PublicBottomNav } from "../components/PublicBottomNav";
 import { MenuDrawer } from "../components/MenuDrawer";
 import { SnippetSheet } from "../components/SnippetSheet";
 import { EventDetail } from "../components/EventDetail";
-import { PublicEventCard } from "../components/PublicEventCard";
-import { PlaceSearch } from "../components/PlaceSearch";
+import { EventsByDay } from "../components/EventsByDay";
+import { DatePicker, OtherDays, PlacePicker } from "../components/Pickers";
 import { Icon, HostGlyph } from "../icons";
 import { currentPosition, nearby, RADII, type Point } from "../lib/nearby";
-import { buildIndex, countTargets, isAt, placeLabel, villageTarget, type Target } from "../lib/search";
+import { villageTarget } from "../lib/search";
 import { dayNumber, formatTimeCompact, monthShort, toIso, weekdayShort } from "../dates";
 
 // Same rationale as the admin MapPage's CHURCH_ICON — an inline SVG
@@ -81,8 +81,7 @@ function nextAt(events: Event[]): Event | undefined {
 }
 
 export function PublicMapPage() {
-  const [filter, setFilter] = useState<Target | null>(null);
-
+  const s = useSelection();
   const [address, setAddress] = useState("");
   // Where the visitor is, from the device or from the address.
   const [here, setHere] = useState<{ point: Point; label: string; accuracy: number } | null>(null);
@@ -105,16 +104,10 @@ export function PublicMapPage() {
     return () => mq.removeEventListener("change", onChange);
   }, []);
 
-  const { data } = usePoll(() => api.listEvents(), []);
-  const todayIso = toIso(new Date());
-  const upcoming = useMemo(() => (data ?? []).filter((e) => e.iso_date != null && e.iso_date >= todayIso), [data, todayIso]);
-  const allEvents = useMemo(() => upcoming.filter((e) => !filter || isAt(e, filter)), [upcoming, filter]);
-  const index = useMemo(() => buildIndex(upcoming).filter((t) => t.kind !== "category"), [upcoming]);
-  const counts = useMemo(() => countTargets(upcoming), [upcoming]);
-  const eventsById = useMemo(() => new Map(allEvents.map((e) => [e.id, e])), [allEvents]);
+  const eventsById = useMemo(() => new Map(s.events.map((e) => [e.id, e])), [s.events]);
   const selectedEvent = selectedId != null ? eventsById.get(selectedId) ?? null : null;
 
-  const locations = useMemo(() => byLocation(allEvents), [allEvents]);
+  const locations = useMemo(() => byLocation(s.events), [s.events]);
 
   const near = useMemo(() => (here ? nearby(locations, here.point, radius) : null), [locations, here, radius]);
   const sorted: (MapLocation & { distanceKm?: number })[] = useMemo(
@@ -143,7 +136,7 @@ export function PublicMapPage() {
         });
         setHere({ point: [lat, lon], label: q, accuracy: 0 });
       }
-      setFilter(null);
+      s.change({ place: undefined, text: undefined });
       setSelectedPlace(null);
       setSelectedId(null);
     } catch (e) {
@@ -160,22 +153,13 @@ export function PublicMapPage() {
   };
 
   const openParish = (e: Event) => {
-    setFilter(villageTarget(e) ?? null);
+    s.change({ place: villageTarget(e), text: undefined });
     leave();
     setSelectedId(null);
     setSelectedPlace(null);
   };
 
   const selectedLocation = selectedPlace ? sorted.find((l) => l.place === selectedPlace) ?? null : null;
-
-  // loc.events (from getMapLocations) are lightweight MapEvent summaries —
-  // resolve to the full Event objects (from listEvents) that PublicEventCard
-  // needs, dropping any that fell out of the current filter set.
-  const fullEvents = (loc: MapLocation): Event[] =>
-    loc.events
-      .map((e) => eventsById.get(e.id))
-      .filter((e): e is Event => e != null)
-      .sort((a, b) => `${a.iso_date ?? ""}${a.raw_time ?? ""}`.localeCompare(`${b.iso_date ?? ""}${b.raw_time ?? ""}`));
 
   return (
     <div className="bdl">
@@ -187,18 +171,15 @@ export function PublicMapPage() {
             onOpenMenu={() => setMenuOpen(true)}
           />
           <main className="main">
-            <PlaceSearch
-              index={index}
-              counts={counts}
-              selected={filter && placeLabel(filter)}
-              onPick={(t) => {
-                setFilter(t);
+            <PlacePicker
+              s={s}
+              onPlace={() => {
                 leave();
                 setSelectedPlace(null);
                 setSelectedId(null);
               }}
-              onClear={() => setFilter(null)}
             />
+            <DatePicker s={s} onReset={leave} />
 
             <button type="button" className="btn near-btn" disabled={locating != null} onClick={() => locate("device")}>
               <Icon name="locate" size={20} /> {locating === "device" ? "Standort wird bestimmt…" : "Kirchen in meiner Nähe"}
@@ -231,12 +212,19 @@ export function PublicMapPage() {
               </p>
             )}
 
-            {here && near && (
+            {!here && s.loaded && sorted.length > 0 && (
+              <div className="count-row">
+                <p className="n">
+                  {sorted.length === 1 ? "1 Ort" : `${sorted.length} Orte`}, {s.events.length === 1 ? "1 Termin" : `${s.events.length} Termine`}
+                </p>
+              </div>
+            )}
+            {here && near && sorted.length > 0 && (
               <div className="near-box" role="status">
                 <p>
                   <strong>
                     {near.outside
-                      ? `Im Umkreis von ${radius} km gibt es keine Orte mit Terminen. Das sind die nächsten:`
+                      ? `Im Umkreis von ${radius} km gibt es für diese Auswahl keine Termine. Das sind die nächsten Orte:`
                       : `${sorted.length === 1 ? "1 Ort" : `${sorted.length} Orte`} ${radius ? `im Umkreis von ${radius} km` : "nach Entfernung"}`}
                   </strong>
                 </p>
@@ -257,7 +245,7 @@ export function PublicMapPage() {
               </div>
             )}
 
-            <div className="map-card" style={{ marginTop: "1rem" }}>
+            <div className="map-card" style={{ marginTop: ".75rem" }}>
               <MapContainer center={SOLOTHURN_CENTER} zoom={10} style={{ width: "100%", height: "360px" }}>
                 <TileLayer
                   attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
@@ -295,8 +283,12 @@ export function PublicMapPage() {
               </MapContainer>
             </div>
 
+            {s.loaded && sorted.length === 0 && (
+              <div className="empty" style={{ marginTop: "1rem" }}>
+                <OtherDays s={s} />
+              </div>
+            )}
             <ul className="map-list">
-              {sorted.length === 0 && <p className="sub">Keine Orte für diese Auswahl.</p>}
               {sorted.map((loc) => {
                 const n = nextAt(loc.events);
                 return (
@@ -369,11 +361,7 @@ export function PublicMapPage() {
                 {selectedLocation.events.length}{" "}
                 {selectedLocation.events.length === 1 ? "Termin" : "Termine"}
               </p>
-              <ul className="cards" style={{ marginTop: ".75rem" }}>
-                {fullEvents(selectedLocation).map((e) => (
-                  <PublicEventCard key={e.id} event={e} onSelect={(ev) => setSelectedId(ev.id)} />
-                ))}
-              </ul>
+              <EventsByDay events={selectedLocation.events} onSelect={(e) => setSelectedId(e.id)} />
             </div>
           ) : (
             <div className="aside-empty">
@@ -407,11 +395,7 @@ export function PublicMapPage() {
                 {selectedLocation.events.length}{" "}
                 {selectedLocation.events.length === 1 ? "Termin" : "Termine"}
               </p>
-              <ul className="cards" style={{ marginTop: ".75rem" }}>
-                {fullEvents(selectedLocation).map((e) => (
-                  <PublicEventCard key={e.id} event={e} onSelect={(ev) => setSelectedId(ev.id)} />
-                ))}
-              </ul>
+              <EventsByDay events={selectedLocation.events} onSelect={(e) => setSelectedId(e.id)} />
             </div>
           </div>
         </>
