@@ -1,7 +1,6 @@
 import { Icon } from "../icons";
 import type { Event } from "../../types";
 import { EventDetail } from "./EventDetail";
-import { VoteBox } from "./VoteBox";
 
 interface Props {
   event: Event | null;
@@ -17,19 +16,16 @@ export function SnippetSheet({ event, onClose, onOpenParish }: Props) {
   return (
     <>
       <div className="overlay" onClick={onClose} />
-      <div className="sheet" role="dialog" aria-label="Kirchenblatt">
+      <div className="sheet" role="dialog" aria-label="Termin">
         <div className="handle" />
         <div className="sheet-head">
-          <h2 className="display">Kirchenblatt</h2>
+          <h2 className="display">Termin</h2>
           <button type="button" className="icon-btn ghost" onClick={onClose} aria-label="Schliessen">
             <Icon name="x" size={20} />
           </button>
         </div>
         <div className="sheet-body">
-          <EventDetail event={event} showFeedback={false} onOpenParish={onOpenParish} />
-        </div>
-        <div className="sheet-foot">
-          <VoteBox eventId={event.id} compact />
+          <EventDetail event={event} onOpenParish={onOpenParish} />
         </div>
       </div>
     </>

@@ -11,8 +11,9 @@ import { PublicBottomNav } from "../components/PublicBottomNav";
 import { MenuDrawer } from "../components/MenuDrawer";
 import { SnippetSheet } from "../components/SnippetSheet";
 import { EventDetail } from "../components/EventDetail";
+import { PublicEventCard } from "../components/PublicEventCard";
 import { Icon, HostGlyph } from "../icons";
-import { formatTimeCompact } from "../dates";
+import { dayNumber, formatTimeCompact, monthShort, toIso, weekdayShort } from "../dates";
 
 // Same rationale as the admin MapPage's CHURCH_ICON — an inline SVG
 // rather than Leaflet's default marker image, since Vite doesn't
@@ -69,16 +70,11 @@ function FitBounds({ points }: { points: [number, number][] }) {
   return null;
 }
 
-function nextByParish(events: Event[]): Record<string, Event> {
-  const next: Record<string, Event> = {};
+/** The next event that takes place at this location. */
+function nextAt(events: Event[]): Event | undefined {
   const now = new Date();
-  const upcoming = events
-    .filter((e) => e.iso_date && e.iso_date >= now.toISOString().slice(0, 10))
-    .sort((a, b) => `${a.iso_date}${a.raw_time ?? ""}`.localeCompare(`${b.iso_date}${b.raw_time ?? ""}`));
-  for (const e of upcoming) {
-    if (e.parish && !next[e.parish]) next[e.parish] = e;
-  }
-  return next;
+  const key = `${toIso(now)}T${now.toTimeString().slice(0, 5)}`;
+  return events.filter((e) => !e.cancelled && `${e.iso_date}T${e.raw_time}` >= key).sort((a, b) => `${a.iso_date}${a.raw_time}`.localeCompare(`${b.iso_date}${b.raw_time}`))[0];
 }
 
 export function PublicMapPage() {
@@ -90,6 +86,11 @@ export function PublicMapPage() {
   const [locating, setLocating] = useState(false);
   const [locateError, setLocateError] = useState<string | null>(null);
   const [selectedId, setSelectedId] = useState<number | null>(null);
+  // The place whose event list is currently shown (sidebar/aside list or
+  // mobile sheet) — distinct from selectedId (one event's detail): a
+  // location with several Termine must show all of them, not jump
+  // straight to just the next one.
+  const [selectedPlace, setSelectedPlace] = useState<string | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
   const [desktop, setDesktop] = useState(() => window.matchMedia("(min-width: 768px)").matches);
 
@@ -105,7 +106,6 @@ export function PublicMapPage() {
   const { data: allEvents } = usePoll(() => api.listEvents(filters), [filtersKey]);
   const eventsById = useMemo(() => new Map((allEvents ?? []).map((e) => [e.id, e])), [allEvents]);
   const selectedEvent = selectedId != null ? eventsById.get(selectedId) ?? null : null;
-  const next = useMemo(() => nextByParish(allEvents ?? []), [allEvents]);
 
   const locations = mapData?.locations ?? [];
 
@@ -146,14 +146,26 @@ export function PublicMapPage() {
   const openParish = (parish: string) => {
     setFilters((f) => ({ ...f, parish }));
     setSelectedId(null);
+    setSelectedPlace(null);
   };
+
+  const selectedLocation = selectedPlace ? sorted.find((l) => l.place === selectedPlace) ?? null : null;
+
+  // loc.events (from getMapLocations) are lightweight MapEvent summaries —
+  // resolve to the full Event objects (from listEvents) that PublicEventCard
+  // needs, dropping any that fell out of the current filter set.
+  const fullEvents = (loc: MapLocation): Event[] =>
+    loc.events
+      .map((e) => eventsById.get(e.id))
+      .filter((e): e is Event => e != null)
+      .sort((a, b) => `${a.iso_date ?? ""}${a.raw_time ?? ""}`.localeCompare(`${b.iso_date ?? ""}${b.raw_time ?? ""}`));
 
   return (
     <div className="bdl">
       <div className="wrap">
         <div className="col">
           <PublicHeader
-            subtitle="Orte · Buchsgau & Gäu"
+            subtitle="Orte und Kirchen"
             activeFilterCount={0}
             showFilterButton={false}
             showVerse={false}
@@ -246,10 +258,14 @@ export function PublicMapPage() {
                           <button
                             key={e.id}
                             type="button"
-                            onClick={() => setSelectedId(e.id)}
+                            onClick={() => {
+                              setSelectedPlace(loc.place);
+                              setSelectedId(e.id);
+                            }}
                             style={{ textAlign: "left", background: "none", border: 0, padding: "2px 0", cursor: "pointer" }}
                           >
-                            {e.raw_date_text} {e.raw_time && `· ${e.raw_time}`} · {e.raw_event_type}
+                            {e.raw_date_text} {e.raw_time && `· ${e.raw_time}`} · {e.cancelled ? "FÄLLT AUS: " : ""}
+                            {e.raw_event_type}
                           </button>
                         ))}
                       </div>
@@ -262,13 +278,16 @@ export function PublicMapPage() {
             <ul className="map-list">
               {sorted.length === 0 && <p className="sub">Keine Orte für diese Auswahl.</p>}
               {sorted.map((loc) => {
-                const n = next[loc.place];
+                const n = nextAt(loc.events);
                 return (
                   <li key={loc.place}>
                     <button
                       type="button"
-                      className={`map-item${selectedId != null && loc.events.some((e) => e.id === selectedId) ? " on" : ""}`}
-                      onClick={() => loc.events[0] && setSelectedId(loc.events[0].id)}
+                      className={`map-item${selectedPlace === loc.place ? " on" : ""}`}
+                      onClick={() => {
+                        setSelectedPlace(loc.place);
+                        setSelectedId(null);
+                      }}
                     >
                       <span className="pin">
                         <Icon name="pin" size={16} />
@@ -277,6 +296,7 @@ export function PublicMapPage() {
                         <span className="nm">{loc.place}</span>
                         <span className="ch">
                           {loc.events.length} {loc.events.length === 1 ? "Termin" : "Termine"}
+                          {loc.approximate ? " · Position ungefähr" : ""}
                           {loc.distanceKm != null ? ` · ${loc.distanceKm.toFixed(1)} km` : ""}
                         </span>
                       </span>
@@ -284,7 +304,9 @@ export function PublicMapPage() {
                         {n ? (
                           <>
                             <span className="t">{formatTimeCompact(n.raw_time)}</span>
-                            <span className="l">nächste Feier</span>
+                            <span className="l">
+                              {weekdayShort(n.iso_date!)} {dayNumber(n.iso_date!)}. {monthShort(n.iso_date!)}
+                            </span>
                           </>
                         ) : (
                           <span className="l">—</span>
@@ -301,25 +323,82 @@ export function PublicMapPage() {
         <aside className="aside">
           {selectedEvent ? (
             <div className="aside-card">
+              {selectedPlace && (
+                <button
+                  type="button"
+                  className="btn secondary"
+                  style={{ marginBottom: ".75rem" }}
+                  onClick={() => setSelectedId(null)}
+                >
+                  <Icon name="left" size={16} /> Zurück zu {selectedPlace}
+                </button>
+              )}
               <p className="display" style={{ fontSize: "1.125rem", fontWeight: 600 }}>
-                Kirchenblatt
+                Termin
               </p>
               <div style={{ marginTop: ".75rem" }}>
-                <EventDetail event={selectedEvent} showFeedback onOpenParish={openParish} />
+                <EventDetail event={selectedEvent} onOpenParish={openParish} />
               </div>
+            </div>
+          ) : selectedLocation ? (
+            <div className="aside-card">
+              <p className="display" style={{ fontSize: "1.125rem", fontWeight: 600 }}>
+                {selectedLocation.place}
+              </p>
+              <p className="sub" style={{ marginTop: ".25rem" }}>
+                {selectedLocation.events.length}{" "}
+                {selectedLocation.events.length === 1 ? "Termin" : "Termine"}
+              </p>
+              <ul className="cards" style={{ marginTop: ".75rem" }}>
+                {fullEvents(selectedLocation).map((e) => (
+                  <PublicEventCard key={e.id} event={e} onSelect={(ev) => setSelectedId(ev.id)} />
+                ))}
+              </ul>
             </div>
           ) : (
             <div className="aside-empty">
               <HostGlyph size={32} />
-              <h2>Aus dem Kirchenblatt</h2>
-              <p>Wählen Sie einen Ort, um die nächste Feier zu sehen.</p>
+              <h2>Ort auswählen</h2>
+              <p>Wählen Sie einen Ort, um alle Termine zu sehen.</p>
             </div>
           )}
         </aside>
       </div>
 
       {!desktop && <PublicBottomNav />}
-      {!desktop && <SnippetSheet event={selectedEvent} onClose={() => setSelectedId(null)} onOpenParish={openParish} />}
+      {!desktop && !selectedEvent && selectedLocation && (
+        <>
+          <div className="overlay" onClick={() => setSelectedPlace(null)} />
+          <div className="sheet" role="dialog" aria-label={selectedLocation.place}>
+            <div className="handle" />
+            <div className="sheet-head">
+              <h2 className="display">{selectedLocation.place}</h2>
+              <button
+                type="button"
+                className="icon-btn ghost"
+                onClick={() => setSelectedPlace(null)}
+                aria-label="Schliessen"
+              >
+                <Icon name="x" size={20} />
+              </button>
+            </div>
+            <div className="sheet-body">
+              <p className="sub">
+                {selectedLocation.events.length}{" "}
+                {selectedLocation.events.length === 1 ? "Termin" : "Termine"}
+              </p>
+              <ul className="cards" style={{ marginTop: ".75rem" }}>
+                {fullEvents(selectedLocation).map((e) => (
+                  <PublicEventCard key={e.id} event={e} onSelect={(ev) => setSelectedId(ev.id)} />
+                ))}
+              </ul>
+            </div>
+          </div>
+        </>
+      )}
+      {!desktop && (
+        <SnippetSheet event={selectedEvent} onClose={() => setSelectedId(null)} onOpenParish={openParish} />
+      )}
       <MenuDrawer open={menuOpen} onClose={() => setMenuOpen(false)} />
     </div>
   );

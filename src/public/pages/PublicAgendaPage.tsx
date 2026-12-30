@@ -74,7 +74,7 @@ export function PublicAgendaPage() {
     const events = allEvents ?? [];
     if (day) return events.filter((e) => e.iso_date === day);
     if (preset === "today") return events.filter((e) => e.iso_date === todayIso);
-    if (preset === "all") return events;
+    if (preset === "all") return events.filter((e) => e.iso_date != null && e.iso_date >= todayIso);
     return events.filter((e) => e.iso_date != null && e.iso_date >= todayIso && e.iso_date < toIso(weekEnd));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [allEvents, preset, day, todayIso]);
@@ -104,7 +104,7 @@ export function PublicAgendaPage() {
     if (!noFilters || preset === "today" || day) return null;
     const nowKey = `${todayIso}T${sortableTime(now.toTimeString().slice(0, 5))}`;
     return (allEvents ?? [])
-      .filter((e) => e.iso_date != null && `${e.iso_date}T${sortableTime(e.raw_time)}` >= nowKey)
+      .filter((e) => !e.cancelled && e.iso_date != null && `${e.iso_date}T${sortableTime(e.raw_time)}` >= nowKey)
       .sort((a, b) => `${a.iso_date}T${sortableTime(a.raw_time)}`.localeCompare(`${b.iso_date}T${sortableTime(b.raw_time)}`))[0];
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [allEvents, filters, preset, day, todayIso]);
@@ -232,9 +232,9 @@ export function PublicAgendaPage() {
                 className={`select-chip${filters.document_id != null ? " active" : ""}`}
                 value={filters.document_id ?? ""}
                 onChange={(e) => setFilters((f) => ({ ...f, document_id: e.target.value ? Number(e.target.value) : undefined }))}
-                aria-label="Kirchenblatt-Ausgabe"
+                aria-label="Quelle"
               >
-                <option value="">Alle Ausgaben</option>
+                <option value="">Alle Quellen</option>
                 {meta?.documents.map((d) => (
                   <option key={d.id} value={d.id}>
                     {d.region}
@@ -286,10 +286,10 @@ export function PublicAgendaPage() {
             <aside className="note">
               <Icon name="info" size={16} />
               <p>
-                Diese Website nutzt KI, um Veranstaltungen zu finden, wobei gelegentlich Fehler auftreten können.
-                Zur Sicherheit zeigen wir bei jedem Termin einen Ausschnitt des originalen Newsletters – bitte
-                prüfen Sie diesen immer auf Zeit und Ort. Wir freuen uns über Ihr Feedback, übernehmen jedoch
-                keine Haftung für fehlerhafte Angaben oder unangekündigte Änderungen des Herausgebers.
+                Die Termine werden automatisch aus Pfarreiblättern und Pfarrei-Websites gelesen und mehrfach
+                geprüft. Unklare Angaben veröffentlichen wir nicht, darum ist die Liste nicht vollständig. Bitte
+                vergleichen Sie Zeit und Ort mit dem Ausschnitt oder der verlinkten Website. Für Fehler und
+                kurzfristige Änderungen übernehmen wir keine Haftung.
               </p>
             </aside>
 
@@ -302,7 +302,7 @@ export function PublicAgendaPage() {
             {featured && <FeaturedCard event={featured} onSelect={openEvent} />}
 
             <div className="count-row">
-              <p className="n">{sorted.length === 1 ? "1 Gottesdienst" : `${sorted.length} Gottesdienste`}</p>
+              <p className="n">{sorted.length === 1 ? "1 Termin" : `${sorted.length} Termine`}</p>
               {filters.parish && <p className="place">{filters.parish}</p>}
               {!filters.parish && filters.document_region && <p className="place">Kanton {filters.document_region}</p>}
             </div>
@@ -310,8 +310,8 @@ export function PublicAgendaPage() {
             {sorted.length === 0 ? (
               <div className="empty">
                 <HostGlyph size={32} />
-                <h2>Keine Gottesdienste</h2>
-                <p>Für diese Auswahl ist im Kirchenblatt nichts eingetragen. Datum oder Pfarrei anpassen.</p>
+                <h2>Keine Termine</h2>
+                <p>Für diese Auswahl ist nichts eingetragen. Datum oder Pfarrei anpassen.</p>
                 <button type="button" className="btn" style={{ marginTop: "1rem" }} onClick={clearFilters}>
                   Filter zurücksetzen
                 </button>
@@ -340,17 +340,17 @@ export function PublicAgendaPage() {
           {selectedEvent ? (
             <div className="aside-card">
               <p className="display" style={{ fontSize: "1.125rem", fontWeight: 600 }}>
-                Kirchenblatt
+                Termin
               </p>
               <div style={{ marginTop: ".75rem" }}>
-                <EventDetail event={selectedEvent} showFeedback onOpenParish={openParish} />
+                <EventDetail event={selectedEvent} onOpenParish={openParish} />
               </div>
             </div>
           ) : (
             <div className="aside-empty">
               <HostGlyph size={32} />
-              <h2>Aus dem Kirchenblatt</h2>
-              <p>Wählen Sie einen Gottesdienst, um den Ausschnitt aus dem Newsletter zu lesen.</p>
+              <h2>Termin auswählen</h2>
+              <p>Wählen Sie einen Gottesdienst, um den Ausschnitt aus der Quelle zu lesen.</p>
             </div>
           )}
         </aside>

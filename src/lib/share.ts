@@ -1,33 +1,17 @@
 import type { Event } from "../types";
+import { sourceLine, timeRange } from "../public/lib/source";
 
-/** FR-6.1: formatted plain-text block for one event. */
+/** Text for sharing one event. */
 export function formatEvent(e: Event): string {
-  const lines = [
-    e.document_region,
-    [e.raw_date_text ?? "Date unknown", e.raw_time].filter(Boolean).join(", "),
-    e.parish ?? e.region ?? "Parish/region unknown",
+  return [
+    e.cancelled ? "FÄLLT AUS" : "",
     e.raw_event_type ?? "",
-    `Category: ${e.category ?? "Unmapped"}`,
-  ];
-  return lines.filter(Boolean).join("\n");
-}
-
-/** FR-6.1: formatted plain-text block for a list/group of events. */
-export function formatEventList(events: Event[], title?: string): string {
-  const header = title ? `${title}\n${"=".repeat(title.length)}\n\n` : "";
-  return header + events.map(formatEvent).join("\n\n---\n\n");
-}
-
-export function mailtoLink(text: string, subject = "Kirchenblatt Agenda"): string {
-  return `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
-}
-
-export function whatsappLink(text: string): string {
-  return `https://wa.me/?text=${encodeURIComponent(text)}`;
-}
-
-export function telegramLink(text: string): string {
-  return `https://t.me/share/url?url=&text=${encodeURIComponent(text)}`;
+    `${e.raw_date_text}, ${timeRange(e)}`,
+    [e.place, e.parish].filter(Boolean).join(", "),
+    `Quelle: ${sourceLine(e)}`,
+  ]
+    .filter(Boolean)
+    .join("\n");
 }
 
 export async function copyToClipboard(text: string): Promise<boolean> {

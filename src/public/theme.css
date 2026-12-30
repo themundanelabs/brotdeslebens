@@ -266,17 +266,6 @@
   font-size: 0.875rem; font-weight: 500;
 }
 .bdl .disclaimer { text-align: center; font-size: 0.75rem; line-height: 1.6; color: var(--muted); }
-.bdl .vote p { font-size: 0.875rem; font-weight: 500; }
-.bdl .vote .hint { margin-top: 0.25rem; font-size: 0.75rem; font-weight: 400; line-height: 1.5; color: var(--muted); }
-.bdl .vote-grid { margin-top: 0.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
-.bdl .vote-btn {
-  display: flex; height: 3rem; align-items: center; justify-content: center; gap: 0.375rem;
-  border: 1px solid var(--rule); border-radius: var(--radius-md); background: var(--linen);
-  font-size: 0.875rem; font-weight: 500;
-}
-.bdl .vote-btn.on { background: var(--wine); color: var(--paper); border-color: var(--wine); }
-.bdl .vote-btn:disabled { opacity: 0.6; }
-.bdl .thanks { margin-top: 0.5rem; font-size: 0.75rem; line-height: 1.5; color: var(--muted); }
 .bdl .map-card { overflow: hidden; border-radius: var(--radius-xl); background: var(--paper); box-shadow: var(--shadow-card); }
 .bdl .map-list { display: flex; flex-direction: column; gap: 0.5rem; padding-bottom: 2rem; list-style: none; margin: 1rem 0 0; padding-left: 0; }
 .bdl .map-item {
@@ -303,3 +292,9 @@
 .bdl .filter-actions { margin-top: 1.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; padding-bottom: 1.25rem; }
 .bdl .host { color: var(--wheat); }
 .bdl .hidden { display: none !important; }
+
+.bdl .tags { display: flex; flex-wrap: wrap; gap: .35rem; margin: .2rem 0; }
+.bdl .tag { font-size: .75rem; font-weight: 600; padding: .05rem .5rem; border-radius: 999px; border: 1px solid var(--rule); color: var(--muted); }
+.bdl .tag.bad { background: #a3151f; border-color: #a3151f; color: #fff; }
+.bdl .card.off-event .ev-title, .bdl .card.off-event .time .t { text-decoration: line-through; }
+.bdl .cancel-box { border: 2px solid #a3151f; color: #a3151f; border-radius: var(--radius-md); padding: .6rem .8rem; }

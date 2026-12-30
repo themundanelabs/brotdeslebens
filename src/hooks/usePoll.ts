@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
-const POLL_INTERVAL_MS = 2500; // NFR-6
+const POLL_INTERVAL_MS = 60_000;
 
 interface PollState<T> {
   data: T | undefined;

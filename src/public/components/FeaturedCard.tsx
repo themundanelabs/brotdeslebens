@@ -21,7 +21,7 @@ export function FeaturedCard({ event, onSelect }: Props) {
         {[event.parish, event.document_region, place].filter(Boolean).join(" · ")}
       </p>
       <WheatRule />
-      <p className="cta">Tippen für den Ausschnitt aus dem Kirchenblatt</p>
+      <p className="cta">Tippen für den Ausschnitt aus der Quelle</p>
     </button>
   );
 }

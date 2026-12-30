@@ -1,181 +1,69 @@
-import type {
-  Document,
-  Event,
-  EventFilters,
-  EventParishLinkPatch,
-  ExtractionMethod,
-  GeocodeSummary,
-  Layout,
-  LineOut,
-  LineRoleLabelPatch,
-  LlmStatus,
-  LlmTestResult,
-  LocalLlmStatus,
-  LocationKind,
-  LocationMapping,
-  MapLocations,
-  Mapping,
-  Meta,
-  ParishLineLabelPatch,
-  TrainResult,
-} from "../types";
+/** All data comes from one file, data/events.json. There is no server behind the website. */
+import type { Event, EventFilters, MapLocation, MapLocations, Meta } from "../types";
 import { ApiError } from "./errors";
-import { staticApi } from "./staticClient";
 
-const API_BASE = import.meta.env.VITE_API_BASE ?? "http://127.0.0.1:8000";
+let cached: Promise<Event[]> | null = null;
 
-async function request<T>(path: string, init?: RequestInit): Promise<T> {
-  const res = await fetch(`${API_BASE}${path}`, {
-    ...init,
-    headers: {
-      ...(init?.body && !(init.body instanceof FormData)
-        ? { "Content-Type": "application/json" }
-        : {}),
-      ...init?.headers,
-    },
-  });
-  if (!res.ok) {
-    let detail = res.statusText;
-    try {
-      const body = await res.json();
-      detail = body.detail ?? detail;
-    } catch {
-      /* ignore */
-    }
-    throw new ApiError(res.status, detail);
+function load(): Promise<Event[]> {
+  if (!cached) {
+    cached = fetch(`${import.meta.env.BASE_URL}data/events.json`, { cache: "no-cache" }).then((res) => {
+      if (!res.ok) throw new ApiError(res.status, "Could not load data/events.json");
+      return res.json() as Promise<Event[]>;
+    });
+    cached.catch(() => (cached = null));
   }
-  if (res.status === 204) return undefined as T;
-  return res.json() as Promise<T>;
+  return cached;
 }
 
-function toQuery(filters: EventFilters): string {
-  const params = new URLSearchParams();
-  if (filters.document_id != null) params.set("document_id", String(filters.document_id));
-  if (filters.region) params.set("region", filters.region);
-  if (filters.parish) params.set("parish", filters.parish);
-  if (filters.date) params.set("date", filters.date);
-  if (filters.category) params.set("category", filters.category);
-  if (filters.search) params.set("search", filters.search);
-  if (filters.today) params.set("today", "true");
-  const qs = params.toString();
-  return qs ? `?${qs}` : "";
+type Key = keyof EventFilters;
+
+/** Each list of options reflects every other active filter, but not its own. */
+function matches(e: Event, f: EventFilters, skip?: Key): boolean {
+  if (f.document_id != null && skip !== "document_id" && e.document_id !== f.document_id) return false;
+  if (f.document_region && skip !== "document_region" && e.document_region !== f.document_region) return false;
+  if (f.parish && skip !== "parish" && e.parish !== f.parish) return false;
+  if (f.category && skip !== "category" && e.category !== f.category) return false;
+  if (f.search) {
+    const text = (e.raw_text ?? "").toLowerCase();
+    if (!f.search.toLowerCase().split(/\s+/).every((w) => text.includes(w))) return false;
+  }
+  return true;
 }
 
-const liveApi = {
-  ApiError,
-  apiBase: API_BASE,
+const distinct = (values: (string | null)[]) =>
+  [...new Set(values.filter((v): v is string => v != null))].sort((a, b) => a.localeCompare(b, "de"));
 
-  listEvents: (filters: EventFilters) => request<Event[]>(`/api/events${toQuery(filters)}`),
-  getEvent: (id: number) => request<Event>(`/api/events/${id}`),
-  getMeta: (filters: EventFilters) => request<Meta>(`/api/meta${toQuery(filters)}`),
+export const api = {
+  listEvents: async (f: EventFilters): Promise<Event[]> => (await load()).filter((e) => matches(e, f)),
 
-  listMappings: (filter: "all" | "unmapped" = "all") =>
-    request<Mapping[]>(`/api/mappings?filter=${filter}`),
-  setMapping: (rawEventType: string, patch: { category: string | null; place: string | null }) =>
-    request<Mapping>(`/api/mappings/${encodeURIComponent(rawEventType)}`, {
-      method: "PUT",
-      body: JSON.stringify(patch),
-    }),
-  bulkSetCategory: (rawEventTypes: string[], category: string | null) =>
-    request<Mapping[]>("/api/mappings/bulk", {
-      method: "POST",
-      body: JSON.stringify({ raw_event_types: rawEventTypes, category }),
-    }),
-  addCategory: (name: string) =>
-    request<string[]>("/api/mappings/categories", {
-      method: "POST",
-      body: JSON.stringify({ name }),
-    }),
-
-  listDocuments: () => request<Document[]>("/api/documents"),
-  uploadDocuments: (files: File[]) => {
-    const form = new FormData();
-    for (const f of files) form.append("files", f);
-    return request<Document[]>("/api/documents", { method: "POST", body: form });
+  getMeta: async (f: EventFilters): Promise<Meta> => {
+    const all = await load();
+    const docs = new Map(all.filter((e) => matches(e, f, "document_id")).map((e) => [e.document_id, e.document_ausgabe]));
+    return {
+      documents: [...docs].map(([id, region]) => ({ id, region })).sort((a, b) => a.region.localeCompare(b.region, "de")),
+      cantons: distinct(all.filter((e) => matches(e, f, "document_region")).map((e) => e.document_region)),
+      parishes: distinct(all.filter((e) => matches(e, f, "parish")).map((e) => e.parish)),
+      categories: distinct(all.filter((e) => matches(e, f, "category")).map((e) => e.category)),
+    };
   },
-  patchDocument: (
-    id: number,
-    patch: Partial<Pick<Document, "region" | "canton" | "layout" | "first_page" | "last_page" | "year">>
-  ) =>
-    request<Document>(`/api/documents/${id}`, {
-      method: "PATCH",
-      body: JSON.stringify(patch),
-    }),
-  listLayouts: () => request<Layout[]>("/api/layouts"),
-  addLayout: (displayName: string) =>
-    request<Layout>("/api/layouts", {
-      method: "POST",
-      body: JSON.stringify({ display_name: displayName }),
-    }),
-  extractDocument: (id: number, method: ExtractionMethod) =>
-    request<Document>(`/api/documents/${id}/extract`, {
-      method: "POST",
-      body: JSON.stringify({ method }),
-    }),
-  deleteDocument: (id: number) => request<void>(`/api/documents/${id}`, { method: "DELETE" }),
-  documentPdfUrl: (id: number) => `${API_BASE}/api/documents/${id}/pdf`,
 
-  getLlmStatus: () => request<LlmStatus>("/api/llm/status"),
-  testLlm: () => request<LlmTestResult>("/api/llm/test", { method: "POST" }),
+  getMapLocations: async (f: EventFilters): Promise<MapLocations> => {
+    const grouped = new Map<string, MapLocation>();
+    for (const e of (await load()).filter((ev) => matches(ev, f))) {
+      const loc = grouped.get(e.map_location);
+      if (loc) loc.events.push(e);
+      else grouped.set(e.map_location, { place: e.map_location, lat: e.lat, lon: e.lon, approximate: e.approximate, events: [e] });
+    }
+    return { locations: [...grouped.values()] };
+  },
 
-  getLocalLlmStatus: () => request<LocalLlmStatus>("/api/llm/local-status"),
-  testLocalLlm: () => request<LlmTestResult>("/api/llm/local-test", { method: "POST" }),
-
-  listLocationMappings: () => request<LocationMapping[]>("/api/location-mappings"),
-  setLocationMapping: (rawText: string, patch: { kind: LocationKind | null; corrected_value: string | null }) =>
-    request<LocationMapping>(`/api/location-mappings/${encodeURIComponent(rawText)}`, {
-      method: "PUT",
-      body: JSON.stringify(patch),
-    }),
-  // Backs the Trainer UI's Parish-mode blocklist — same location_mappings
-  // table/kind='ignore' as setLocationMapping, but listed without the
-  // "already extracted somewhere" (count > 0) filter listLocationMappings
-  // applies, so a freshly-blocklisted entry shows immediately.
-  listIgnoredHeaders: () => request<string[]>("/api/location-mappings/ignored-headers"),
-
-  getDocumentLines: (documentId: number, page: number) =>
-    request<LineOut[]>(`/api/documents/${documentId}/lines?page=${page}`),
-  setParishLineLabel: (documentId: number, patch: ParishLineLabelPatch) =>
-    request<void>(`/api/documents/${documentId}/labels/parish`, {
-      method: "POST",
-      body: JSON.stringify(patch),
-    }),
-  setEventParishLink: (documentId: number, patch: EventParishLinkPatch) =>
-    request<void>(`/api/documents/${documentId}/labels/link`, {
-      method: "POST",
-      body: JSON.stringify(patch),
-    }),
-  setLineRoleLabel: (documentId: number, patch: LineRoleLabelPatch) =>
-    request<void>(`/api/documents/${documentId}/labels/line-role`, {
-      method: "POST",
-      body: JSON.stringify(patch),
-    }),
-  trainModel: (model: "parish" | "event_type" | "line_role", documentId: number) =>
-    request<TrainResult>(`/api/train/${model}?document_id=${documentId}`, { method: "POST" }),
-
-  getMapLocations: (filters: EventFilters) =>
-    request<MapLocations>(`/api/map/locations${toQuery(filters)}`),
-  geocodePlaces: () => request<GeocodeSummary>("/api/map/geocode", { method: "POST" }),
-  geocodeAddress: (address: string) =>
-    request<{ lat: number; lon: number }>("/api/map/geocode-address", {
-      method: "POST",
-      body: JSON.stringify({ address }),
-    }),
+  /** One search per click, sent from the visitor's browser to OpenStreetMap. */
+  geocodeAddress: async (address: string): Promise<{ lat: number; lon: number }> => {
+    const params = new URLSearchParams({ q: address, countrycodes: "ch", format: "json", limit: "1" });
+    const res = await fetch(`https://nominatim.openstreetmap.org/search?${params}`);
+    if (!res.ok) throw new ApiError(res.status, "Could not reach the address service");
+    const hits = (await res.json()) as { lat: string; lon: string }[];
+    if (!hits.length) throw new ApiError(404, "Address not found");
+    return { lat: parseFloat(hits[0].lat), lon: parseFloat(hits[0].lon) };
+  },
 };
-
-// The shared contract both the live (this file's default) and static
-// (staticClient.ts, used by the public build — see its module docstring)
-// implementations satisfy. Every page imports `api` and never cares which
-// one it got; admin-only methods still need to type-check even in the
-// static build since the admin pages' *code* still references them
-// (they're just never reached at runtime there — see App.tsx's
-// build-time route gating).
-export type Api = typeof liveApi;
-
-// `VITE_DATA_MODE` is unset in every build except the public one
-// (`.env.public`), so this is always `liveApi` — same object, same
-// behavior, for local dev and the admin build. A plain static import
-// (not dynamic) so Vite's build-time env replacement + Rollup's dead-
-// code elimination can fold the unused branch away entirely per build —
-// no async/module-loading behavior change for either branch.
-export const api: Api = import.meta.env.VITE_DATA_MODE === "static" ? staticApi : liveApi;
