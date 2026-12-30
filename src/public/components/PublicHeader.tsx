@@ -24,7 +24,7 @@ export function PublicHeader({ subtitle, showVerse, onOpenMenu }: Props) {
             <Icon name="calendar" size={16} /> Gottesdienste
           </NavLink>
           <NavLink to="/map" className={({ isActive }) => `tab${isActive ? " on" : ""}`}>
-            <Icon name="map" size={16} /> Orte
+            <Icon name="map" size={16} /> Karte
           </NavLink>
         </nav>
       </div>

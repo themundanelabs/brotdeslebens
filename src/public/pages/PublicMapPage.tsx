@@ -14,6 +14,7 @@ import { EventDetail } from "../components/EventDetail";
 import { PublicEventCard } from "../components/PublicEventCard";
 import { PlaceSearch } from "../components/PlaceSearch";
 import { Icon, HostGlyph } from "../icons";
+import { currentPosition, nearby, RADII, type Point } from "../lib/nearby";
 import { buildIndex, countTargets, isAt, placeLabel, villageTarget, type Target } from "../lib/search";
 import { dayNumber, formatTimeCompact, monthShort, toIso, weekdayShort } from "../dates";
 
@@ -47,16 +48,6 @@ const YOU_ICON = L.divIcon({
 });
 
 const SOLOTHURN_CENTER: [number, number] = [47.29, 7.7];
-
-function haversineKm(a: [number, number], b: [number, number]): number {
-  const R = 6371;
-  const dLat = ((b[0] - a[0]) * Math.PI) / 180;
-  const dLon = ((b[1] - a[1]) * Math.PI) / 180;
-  const lat1 = (a[0] * Math.PI) / 180;
-  const lat2 = (b[0] * Math.PI) / 180;
-  const h = Math.sin(dLat / 2) ** 2 + Math.cos(lat1) * Math.cos(lat2) * Math.sin(dLon / 2) ** 2;
-  return 2 * R * Math.asin(Math.sqrt(h));
-}
 
 function FitBounds({ points }: { points: [number, number][] }) {
   const map = useMap();
@@ -93,8 +84,10 @@ export function PublicMapPage() {
   const [filter, setFilter] = useState<Target | null>(null);
 
   const [address, setAddress] = useState("");
-  const [addressCoords, setAddressCoords] = useState<[number, number] | null>(null);
-  const [locating, setLocating] = useState(false);
+  // Where the visitor is, from the device or from the address.
+  const [here, setHere] = useState<{ point: Point; label: string; accuracy: number } | null>(null);
+  const [radius, setRadius] = useState<number | null>(5);
+  const [locating, setLocating] = useState<"device" | "address" | null>(null);
   const [locateError, setLocateError] = useState<string | null>(null);
   const [selectedId, setSelectedId] = useState<number | null>(null);
   // The place whose event list is currently shown (sidebar/aside list or
@@ -123,42 +116,52 @@ export function PublicMapPage() {
 
   const locations = useMemo(() => byLocation(allEvents), [allEvents]);
 
-  const sorted: (MapLocation & { distanceKm: number | null })[] = useMemo(() => {
-    const withDistance = locations.map((loc) => ({
-      ...loc,
-      distanceKm: addressCoords ? haversineKm(addressCoords, [loc.lat, loc.lon]) : null,
-    }));
-    if (addressCoords) withDistance.sort((a, b) => (a.distanceKm ?? 0) - (b.distanceKm ?? 0));
-    else withDistance.sort((a, b) => a.place.localeCompare(b.place));
-    return withDistance;
-  }, [locations, addressCoords]);
-
-  const points: [number, number][] = useMemo(
-    () =>
-      addressCoords
-        ? [addressCoords, ...locations.map((l): [number, number] => [l.lat, l.lon])]
-        : locations.map((l): [number, number] => [l.lat, l.lon]),
-    [locations, addressCoords]
+  const near = useMemo(() => (here ? nearby(locations, here.point, radius) : null), [locations, here, radius]);
+  const sorted: (MapLocation & { distanceKm?: number })[] = useMemo(
+    () => near?.places ?? [...locations].sort((a, b) => a.place.localeCompare(b.place, "de")),
+    [locations, near]
   );
 
-  const findNearest = async () => {
+  const points: Point[] = useMemo(
+    () => [...(here ? [here.point] : []), ...sorted.map((l): Point => [l.lat, l.lon])],
+    [sorted, here]
+  );
+
+  const locate = async (how: "device" | "address") => {
     const q = address.trim();
-    if (!q) return;
-    setLocating(true);
+    if (locating || (how === "address" && !q)) return;
+    setLocating(how);
     setLocateError(null);
     try {
-      const { lat, lon } = await api.geocodeAddress(q);
-      setAddressCoords([lat, lon]);
-    } catch {
-      setLocateError("Adresse nicht gefunden. Bitte Strasse und Ort angeben.");
-      setAddressCoords(null);
+      if (how === "device") {
+        const p = await currentPosition();
+        setHere({ ...p, label: "Ihr Standort" });
+        setAddress("");
+      } else {
+        const { lat, lon } = await api.geocodeAddress(q).catch(() => {
+          throw new Error("Adresse nicht gefunden. Bitte Strasse und Ort angeben.");
+        });
+        setHere({ point: [lat, lon], label: q, accuracy: 0 });
+      }
+      setFilter(null);
+      setSelectedPlace(null);
+      setSelectedId(null);
+    } catch (e) {
+      setLocateError((e as Error).message);
+      setHere(null);
     } finally {
-      setLocating(false);
+      setLocating(null);
     }
+  };
+  const leave = () => {
+    setHere(null);
+    setAddress("");
+    setLocateError(null);
   };
 
   const openParish = (e: Event) => {
     setFilter(villageTarget(e) ?? null);
+    leave();
     setSelectedId(null);
     setSelectedPlace(null);
   };
@@ -179,7 +182,7 @@ export function PublicMapPage() {
       <div className="wrap">
         <div className="col">
           <PublicHeader
-            subtitle="Orte und Kirchen"
+            subtitle="Karte der Kirchen und Orte"
             showVerse={false}
             onOpenMenu={() => setMenuOpen(true)}
           />
@@ -190,45 +193,68 @@ export function PublicMapPage() {
               selected={filter && placeLabel(filter)}
               onPick={(t) => {
                 setFilter(t);
+                leave();
                 setSelectedPlace(null);
                 setSelectedId(null);
               }}
               onClear={() => setFilter(null)}
             />
 
-            <div className="search" style={{ marginTop: ".75rem" }}>
+            <button type="button" className="btn near-btn" disabled={locating != null} onClick={() => locate("device")}>
+              <Icon name="locate" size={20} /> {locating === "device" ? "Standort wird bestimmt…" : "Kirchen in meiner Nähe"}
+            </button>
+
+            <form
+              className="search address"
+              onSubmit={(e) => {
+                e.preventDefault();
+                locate("address");
+              }}
+            >
               <span className="lead">
                 <Icon name="pin" size={16} />
               </span>
               <input
                 type="text"
-                placeholder="Ihre Adresse (Strasse, Ort)…"
+                placeholder="oder Adresse eingeben"
+                aria-label="Adresse, in deren Nähe gesucht wird"
                 value={address}
                 onChange={(e) => setAddress(e.target.value)}
-                onKeyDown={(e) => e.key === "Enter" && findNearest()}
               />
-            </div>
-            <div className="row no-scroll">
-              <button type="button" className="chip on" disabled={locating || !address.trim()} onClick={findNearest}>
-                {locating ? "Suche…" : "Nächste finden"}
+              <button type="submit" className="btn" disabled={locating != null || !address.trim()}>
+                {locating === "address" ? "Suche…" : "Suchen"}
               </button>
-              {addressCoords && (
-                <button
-                  type="button"
-                  className="chip reset"
-                  onClick={() => {
-                    setAddressCoords(null);
-                    setAddress("");
-                  }}
-                >
-                  Zurücksetzen
-                </button>
-              )}
-            </div>
+            </form>
             {locateError && (
-              <p className="sub" style={{ color: "var(--wine)" }}>
+              <p className="sub" role="alert" style={{ color: "var(--wine)" }}>
                 {locateError}
               </p>
+            )}
+
+            {here && near && (
+              <div className="near-box" role="status">
+                <p>
+                  <strong>
+                    {near.outside
+                      ? `Im Umkreis von ${radius} km gibt es keine Orte mit Terminen. Das sind die nächsten:`
+                      : `${sorted.length === 1 ? "1 Ort" : `${sorted.length} Orte`} ${radius ? `im Umkreis von ${radius} km` : "nach Entfernung"}`}
+                  </strong>
+                </p>
+                <p className="sub">
+                  {here.label}. Entfernung in Luftlinie.
+                  {here.accuracy > 1000 ? ` Der Standort ist nur auf etwa ${Math.round(here.accuracy / 1000)} km genau.` : ""}
+                </p>
+                <div className="row tight no-scroll">
+                  {[...RADII, null].map((r) => (
+                    <button key={r ?? "all"} type="button" className={`chip ${radius === r ? "on" : "off"}`} aria-pressed={radius === r} onClick={() => setRadius(r)}>
+                      {r ? `${r} km` : "Alle"}
+                    </button>
+                  ))}
+                  <button type="button" className="chip reset" onClick={leave}>
+                    Beenden
+                  </button>
+                </div>
+              </div>
             )}
 
             <div className="map-card" style={{ marginTop: "1rem" }}>
@@ -238,12 +264,12 @@ export function PublicMapPage() {
                   url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
                 />
                 <FitBounds points={points} />
-                {addressCoords && (
-                  <Marker position={addressCoords} icon={YOU_ICON}>
-                    <Popup>Sie sind hier</Popup>
+                {here && (
+                  <Marker position={here.point} icon={YOU_ICON} zIndexOffset={10000}>
+                    <Popup>{here.label}</Popup>
                   </Marker>
                 )}
-                {locations.map((loc) => (
+                {sorted.map((loc) => (
                   <Marker key={loc.place} position={[loc.lat, loc.lon]} icon={CHURCH_ICON}>
                     <Popup>
                       <div style={{ display: "flex", flexDirection: "column", gap: "2px", fontSize: "12px" }}>
@@ -290,8 +316,8 @@ export function PublicMapPage() {
                         <span className="nm">{loc.place}</span>
                         <span className="ch">
                           {loc.events.length} {loc.events.length === 1 ? "Termin" : "Termine"}
-                          {loc.approximate ? " · Position ungefähr" : ""}
-                          {loc.distanceKm != null ? ` · ${loc.distanceKm.toFixed(1)} km` : ""}
+                          {loc.approximate && loc.distanceKm == null ? " · Position ungefähr" : ""}
+                          {loc.distanceKm != null ? ` · ${loc.approximate ? "ca. " : ""}${loc.distanceKm.toFixed(1)} km` : ""}
                         </span>
                       </span>
                       <span className="nx">

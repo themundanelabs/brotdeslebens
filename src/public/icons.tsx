@@ -13,6 +13,7 @@ const PATHS: Record<string, string> = {
   share: "",
   pluscal: "M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z M12 14v4M10 16h4",
   check: "M20 6 9 17l-5-5",
+  locate: "M12 2v3M12 19v3M2 12h3M19 12h3M12 5a7 7 0 1 0 0 14 7 7 0 0 0 0-14z M12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4z",
   left: "m15 18-6-6 6-6",
 };
 
