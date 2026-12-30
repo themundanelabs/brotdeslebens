@@ -5,14 +5,16 @@ import "leaflet/dist/leaflet.css";
 import { MapContainer, Marker, Popup, TileLayer, useMap } from "react-leaflet";
 import { api } from "../../api/client";
 import { usePoll } from "../../hooks/usePoll";
-import type { Event, EventFilters, MapLocation } from "../../types";
+import type { Event, MapLocation } from "../../types";
 import { PublicHeader } from "../components/PublicHeader";
 import { PublicBottomNav } from "../components/PublicBottomNav";
 import { MenuDrawer } from "../components/MenuDrawer";
 import { SnippetSheet } from "../components/SnippetSheet";
 import { EventDetail } from "../components/EventDetail";
 import { PublicEventCard } from "../components/PublicEventCard";
+import { PlaceSearch } from "../components/PlaceSearch";
 import { Icon, HostGlyph } from "../icons";
+import { buildIndex, countTargets, isAt, placeLabel, villageTarget, type Target } from "../lib/search";
 import { dayNumber, formatTimeCompact, monthShort, toIso, weekdayShort } from "../dates";
 
 // Same rationale as the admin MapPage's CHURCH_ICON — an inline SVG
@@ -70,6 +72,16 @@ function FitBounds({ points }: { points: [number, number][] }) {
   return null;
 }
 
+function byLocation(events: Event[]): MapLocation[] {
+  const grouped = new Map<string, MapLocation>();
+  for (const e of events) {
+    const loc = grouped.get(e.map_location);
+    if (loc) loc.events.push(e);
+    else grouped.set(e.map_location, { place: e.map_location, lat: e.lat, lon: e.lon, approximate: e.approximate, events: [e] });
+  }
+  return [...grouped.values()];
+}
+
 /** The next event that takes place at this location. */
 function nextAt(events: Event[]): Event | undefined {
   const now = new Date();
@@ -78,8 +90,7 @@ function nextAt(events: Event[]): Event | undefined {
 }
 
 export function PublicMapPage() {
-  const [filters, setFilters] = useState<EventFilters>({});
-  const filtersKey = useMemo(() => JSON.stringify(filters), [filters]);
+  const [filter, setFilter] = useState<Target | null>(null);
 
   const [address, setAddress] = useState("");
   const [addressCoords, setAddressCoords] = useState<[number, number] | null>(null);
@@ -101,13 +112,16 @@ export function PublicMapPage() {
     return () => mq.removeEventListener("change", onChange);
   }, []);
 
-  const { data: meta } = usePoll(() => api.getMeta(filters), [filtersKey]);
-  const { data: mapData } = usePoll(() => api.getMapLocations(filters), [filtersKey]);
-  const { data: allEvents } = usePoll(() => api.listEvents(filters), [filtersKey]);
-  const eventsById = useMemo(() => new Map((allEvents ?? []).map((e) => [e.id, e])), [allEvents]);
+  const { data } = usePoll(() => api.listEvents(), []);
+  const todayIso = toIso(new Date());
+  const upcoming = useMemo(() => (data ?? []).filter((e) => e.iso_date != null && e.iso_date >= todayIso), [data, todayIso]);
+  const allEvents = useMemo(() => upcoming.filter((e) => !filter || isAt(e, filter)), [upcoming, filter]);
+  const index = useMemo(() => buildIndex(upcoming).filter((t) => t.kind !== "category"), [upcoming]);
+  const counts = useMemo(() => countTargets(upcoming), [upcoming]);
+  const eventsById = useMemo(() => new Map(allEvents.map((e) => [e.id, e])), [allEvents]);
   const selectedEvent = selectedId != null ? eventsById.get(selectedId) ?? null : null;
 
-  const locations = mapData?.locations ?? [];
+  const locations = useMemo(() => byLocation(allEvents), [allEvents]);
 
   const sorted: (MapLocation & { distanceKm: number | null })[] = useMemo(() => {
     const withDistance = locations.map((loc) => ({
@@ -143,8 +157,8 @@ export function PublicMapPage() {
     }
   };
 
-  const openParish = (parish: string) => {
-    setFilters((f) => ({ ...f, parish }));
+  const openParish = (e: Event) => {
+    setFilter(villageTarget(e) ?? null);
     setSelectedId(null);
     setSelectedPlace(null);
   };
@@ -166,41 +180,21 @@ export function PublicMapPage() {
         <div className="col">
           <PublicHeader
             subtitle="Orte und Kirchen"
-            activeFilterCount={0}
-            showFilterButton={false}
             showVerse={false}
             onOpenMenu={() => setMenuOpen(true)}
-            onOpenFilters={() => {}}
           />
           <main className="main">
-            <div className="row tight no-scroll">
-              <select
-                className={`select-chip${filters.document_region ? " active" : ""}`}
-                value={filters.document_region ?? ""}
-                onChange={(e) => setFilters((f) => ({ ...f, document_region: e.target.value || undefined }))}
-                aria-label="Kanton"
-              >
-                <option value="">Alle Kantone</option>
-                {(meta?.cantons ?? []).map((c) => (
-                  <option key={c} value={c}>
-                    {c}
-                  </option>
-                ))}
-              </select>
-              <select
-                className={`select-chip${filters.parish ? " active" : ""}`}
-                value={filters.parish ?? ""}
-                onChange={(e) => setFilters((f) => ({ ...f, parish: e.target.value || undefined }))}
-                aria-label="Standort"
-              >
-                <option value="">Alle Standorte</option>
-                {meta?.parishes.map((p) => (
-                  <option key={p} value={p}>
-                    {p}
-                  </option>
-                ))}
-              </select>
-            </div>
+            <PlaceSearch
+              index={index}
+              counts={counts}
+              selected={filter && placeLabel(filter)}
+              onPick={(t) => {
+                setFilter(t);
+                setSelectedPlace(null);
+                setSelectedId(null);
+              }}
+              onClear={() => setFilter(null)}
+            />
 
             <div className="search" style={{ marginTop: ".75rem" }}>
               <span className="lead">

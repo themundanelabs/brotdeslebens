@@ -2,38 +2,42 @@ import { useEffect, useMemo, useState } from "react";
 import "../theme.css";
 import { api } from "../../api/client";
 import { usePoll } from "../../hooks/usePoll";
-import type { Event, EventFilters } from "../../types";
+import type { Event } from "../../types";
 import { PublicHeader } from "../components/PublicHeader";
 import { PublicBottomNav } from "../components/PublicBottomNav";
 import { MenuDrawer } from "../components/MenuDrawer";
-import { FilterSheet } from "../components/FilterSheet";
+import { PlaceSearch } from "../components/PlaceSearch";
 import { SnippetSheet } from "../components/SnippetSheet";
 import { EventDetail } from "../components/EventDetail";
 import { DayStrip } from "../components/DayStrip";
 import { PublicEventCard } from "../components/PublicEventCard";
 import { FeaturedCard } from "../components/FeaturedCard";
 import { Icon, HostGlyph } from "../icons";
+import { buildIndex, countTargets, hasText, isAt, placeLabel, villageTarget, type Target } from "../lib/search";
 import { headingDate, isToday, sortableTime, toIso } from "../dates";
 
 type Preset = "today" | "week" | "all";
 
-function activeFilterCount(filters: EventFilters, preset: Preset, day: string | null): number {
-  return (
-    (filters.document_region ? 1 : 0) +
-    (filters.document_id != null ? 1 : 0) +
-    (filters.parish ? 1 : 0) +
-    (filters.category ? 1 : 0) +
-    (filters.search ? 1 : 0) +
-    (preset !== "week" || day ? 1 : 0)
-  );
+interface Filters {
+  place?: Target;
+  category?: string;
+  source?: string;
+  text?: string;
 }
 
+/** The two kinds most visitors look for come first in the list. */
+const FIRST = ["Eucharistiefeier", "Anderer oder ökumenischer Gottesdienst"];
+const rank = (c: string) => (FIRST.includes(c) ? FIRST.indexOf(c) : FIRST.length);
+const byRank = (a: string, b: string) => rank(a) - rank(b) || a.localeCompare(b, "de");
+
+const matches = (e: Event, f: Filters) =>
+  (!f.place || isAt(e, f.place)) && (!f.category || e.category === f.category) && (!f.source || e.document_ausgabe === f.source) && (!f.text || hasText(e, f.text));
+
 export function PublicAgendaPage() {
-  const [filters, setFilters] = useState<EventFilters>({});
+  const [filters, setFilters] = useState<Filters>({});
   const [preset, setPreset] = useState<Preset>("week");
   const [day, setDay] = useState<string | null>(null);
   const [selectedId, setSelectedId] = useState<number | null>(null);
-  const [filtersOpen, setFiltersOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [desktop, setDesktop] = useState(() => window.matchMedia("(min-width: 768px)").matches);
 
@@ -44,40 +48,32 @@ export function PublicAgendaPage() {
     return () => mq.removeEventListener("change", onChange);
   }, []);
 
-  const filtersKey = useMemo(() => JSON.stringify(filters), [filters]);
-  const { data: meta } = usePoll(() => api.getMeta(filters), [filtersKey]);
-  const { data: allEvents, error } = usePoll(() => api.listEvents(filters), [filtersKey]);
-
-  // FR-4.3 equivalent: drop a filter value that's no longer reachable
-  // given the other active filters.
-  useEffect(() => {
-    if (!meta) return;
-    const patch: EventFilters = {};
-    if (filters.document_region && !(meta.cantons ?? []).includes(filters.document_region)) {
-      patch.document_region = undefined;
-    }
-    if (filters.document_id != null && !meta.documents.some((d) => d.id === filters.document_id)) {
-      patch.document_id = undefined;
-    }
-    if (filters.parish && !meta.parishes.includes(filters.parish)) patch.parish = undefined;
-    if (filters.category && !meta.categories.includes(filters.category)) patch.category = undefined;
-    if (Object.keys(patch).length > 0) setFilters((f) => ({ ...f, ...patch }));
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [meta]);
+  const { data, error } = usePoll(() => api.listEvents(), []);
 
   const now = new Date();
   const todayIso = toIso(now);
   const weekEnd = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   weekEnd.setDate(weekEnd.getDate() + 7);
 
-  const dateFiltered = useMemo(() => {
-    const events = allEvents ?? [];
-    if (day) return events.filter((e) => e.iso_date === day);
-    if (preset === "today") return events.filter((e) => e.iso_date === todayIso);
-    if (preset === "all") return events.filter((e) => e.iso_date != null && e.iso_date >= todayIso);
-    return events.filter((e) => e.iso_date != null && e.iso_date >= todayIso && e.iso_date < toIso(weekEnd));
+  const upcoming = useMemo(() => (data ?? []).filter((e) => e.iso_date != null && e.iso_date >= todayIso), [data, todayIso]);
+  const allEvents = useMemo(() => data && upcoming.filter((e) => matches(e, filters)), [data, upcoming, filters]);
+
+  const inDates = useMemo(() => {
+    const end = toIso(weekEnd);
+    return (e: Event) => (day ? e.iso_date === day : preset === "today" ? e.iso_date === todayIso : preset === "all" || e.iso_date! < end);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [allEvents, preset, day, todayIso]);
+  }, [preset, day, todayIso]);
+  const dateFiltered = useMemo(() => (allEvents ?? []).filter(inDates), [allEvents, inDates]);
+
+  const index = useMemo(() => buildIndex(upcoming), [upcoming]);
+  // The numbers in the suggestions: for the chosen dates, kind and source, whatever place is set now.
+  const pool = useMemo(
+    () => upcoming.filter((e) => inDates(e) && matches(e, { category: filters.category, source: filters.source })),
+    [upcoming, inDates, filters.category, filters.source]
+  );
+  const targetCounts = useMemo(() => countTargets(pool), [pool]);
+  const categories = useMemo(() => [...new Set(upcoming.map((e) => e.category!))].sort(byRank), [upcoming]);
+  const sources = useMemo(() => [...new Set(upcoming.map((e) => e.document_ausgabe))].sort((a, b) => a.localeCompare(b, "de")), [upcoming]);
 
   const sorted = useMemo(
     () =>
@@ -99,9 +95,7 @@ export function PublicAgendaPage() {
   }, [allEvents]);
 
   const featured = useMemo(() => {
-    const noFilters =
-      !filters.document_region && !filters.document_id && !filters.parish && !filters.category && !filters.search;
-    if (!noFilters || preset === "today" || day) return null;
+    if (Object.values(filters).some(Boolean) || preset === "today" || day) return null;
     const nowKey = `${todayIso}T${sortableTime(now.toTimeString().slice(0, 5))}`;
     return (allEvents ?? [])
       .filter((e) => !e.cancelled && e.iso_date != null && `${e.iso_date}T${sortableTime(e.raw_time)}` >= nowKey)
@@ -115,13 +109,15 @@ export function PublicAgendaPage() {
     }
   }, [allEvents, selectedId]);
 
+  const otherDays = allEvents?.length ?? 0; // used when the chosen dates have no event
   const selectedEvent = allEvents?.find((e) => e.id === selectedId) ?? null;
 
   const openEvent = (e: Event) => setSelectedId(e.id);
-  const openParish = (parish: string) => {
-    setFilters((f) => ({ ...f, parish }));
+  const openParish = (e: Event) => {
+    setFilters((f) => ({ ...f, place: villageTarget(e), text: undefined }));
     setSelectedId(null);
   };
+  const pick = (t: Target) => setFilters((f) => (t.kind === "category" ? { ...f, category: t.value } : { ...f, place: t, text: undefined }));
   const clearFilters = () => {
     setFilters({});
     setPreset("week");
@@ -136,7 +132,8 @@ export function PublicAgendaPage() {
     grouped.get(e.iso_date)!.push(e);
   }
 
-  const nFilters = activeFilterCount(filters, preset, day);
+  const filtered = Object.values(filters).some(Boolean) || preset !== "week" || day != null;
+  const placeName = filters.place && placeLabel(filters.place);
 
   return (
     <div className="bdl">
@@ -144,35 +141,21 @@ export function PublicAgendaPage() {
         <div className="col">
           <PublicHeader
             subtitle="Kirchenblatt Agenda"
-            activeFilterCount={nFilters}
-            showFilterButton
             showVerse
             onOpenMenu={() => setMenuOpen(true)}
-            onOpenFilters={() => setFiltersOpen(true)}
           />
           <main className="main">
-            <div className="search">
-              <span className="lead">
-                <Icon name="search" size={16} />
-              </span>
-              <input
-                type="search"
-                placeholder="Suche: Eucharistie, Pfarrei, Jahrzeit…"
-                value={filters.search ?? ""}
-                onChange={(e) => setFilters((f) => ({ ...f, search: e.target.value || undefined }))}
-                aria-label="Suche"
-              />
-              {filters.search && (
-                <button
-                  type="button"
-                  className="clear"
-                  aria-label="Suche leeren"
-                  onClick={() => setFilters((f) => ({ ...f, search: undefined }))}
-                >
-                  <Icon name="x" size={16} />
-                </button>
-              )}
-            </div>
+            <PlaceSearch
+              index={index}
+              counts={targetCounts}
+              selected={placeName ?? (filters.text ? `«${filters.text}»` : null)}
+              onPick={pick}
+              onClear={() => setFilters((f) => ({ ...f, place: undefined, text: undefined }))}
+              text={{
+                count: (q) => pool.filter((e) => hasText(e, q)).length,
+                onPick: (q) => setFilters((f) => ({ ...f, place: undefined, text: q })),
+              }}
+            />
 
             <div className="row no-scroll">
               <button
@@ -205,7 +188,7 @@ export function PublicAgendaPage() {
               >
                 Alle Daten
               </button>
-              {nFilters > 0 && (
+              {filtered && (
                 <button type="button" className="chip reset" onClick={clearFilters}>
                   Zurücksetzen
                 </button>
@@ -214,73 +197,33 @@ export function PublicAgendaPage() {
 
             <DayStrip selectedDay={day ?? (preset === "today" ? todayIso : null)} counts={counts} onSelect={setDay} />
 
-            <div className="row tight no-scroll">
+            <div className="selects">
               <select
-                className={`select-chip${filters.document_region ? " active" : ""}`}
-                value={filters.document_region ?? ""}
-                onChange={(e) => setFilters((f) => ({ ...f, document_region: e.target.value || undefined }))}
-                aria-label="Kanton"
+                className={`select-chip${filters.category ? " active" : ""}`}
+                value={filters.category ?? ""}
+                onChange={(e) => setFilters((f) => ({ ...f, category: e.target.value || undefined }))}
+                aria-label="Art der Feier"
               >
-                <option value="">Alle Kantone</option>
-                {(meta?.cantons ?? []).map((c) => (
+                <option value="">Alle Feiern</option>
+                {categories.map((c) => (
                   <option key={c} value={c}>
                     {c}
                   </option>
                 ))}
               </select>
               <select
-                className={`select-chip${filters.document_id != null ? " active" : ""}`}
-                value={filters.document_id ?? ""}
-                onChange={(e) => setFilters((f) => ({ ...f, document_id: e.target.value ? Number(e.target.value) : undefined }))}
+                className={`select-chip${filters.source ? " active" : ""}`}
+                value={filters.source ?? ""}
+                onChange={(e) => setFilters((f) => ({ ...f, source: e.target.value || undefined }))}
                 aria-label="Quelle"
               >
                 <option value="">Alle Quellen</option>
-                {meta?.documents.map((d) => (
-                  <option key={d.id} value={d.id}>
-                    {d.region}
+                {sources.map((s) => (
+                  <option key={s} value={s}>
+                    {s}
                   </option>
                 ))}
               </select>
-            </div>
-
-            <div className="row tight no-scroll">
-              <button
-                type="button"
-                className={`chip ${!filters.parish ? "on" : "off"}`}
-                onClick={() => setFilters((f) => ({ ...f, parish: undefined }))}
-              >
-                Alle Standorte
-              </button>
-              {meta?.parishes.map((p) => (
-                <button
-                  key={p}
-                  type="button"
-                  className={`chip ${filters.parish === p ? "on" : "off"}`}
-                  onClick={() => setFilters((f) => ({ ...f, parish: p }))}
-                >
-                  {p}
-                </button>
-              ))}
-            </div>
-
-            <div className="row tight no-scroll">
-              <button
-                type="button"
-                className={`chip ${!filters.category ? "on" : "off"}`}
-                onClick={() => setFilters((f) => ({ ...f, category: undefined }))}
-              >
-                Alle Feiern
-              </button>
-              {meta?.categories.map((c) => (
-                <button
-                  key={c}
-                  type="button"
-                  className={`chip ${filters.category === c ? "on" : "off"}`}
-                  onClick={() => setFilters((f) => ({ ...f, category: c }))}
-                >
-                  {c}
-                </button>
-              ))}
             </div>
 
             <aside className="note">
@@ -303,16 +246,35 @@ export function PublicAgendaPage() {
 
             <div className="count-row">
               <p className="n">{sorted.length === 1 ? "1 Termin" : `${sorted.length} Termine`}</p>
-              {filters.parish && <p className="place">{filters.parish}</p>}
-              {!filters.parish && filters.document_region && <p className="place">Kanton {filters.document_region}</p>}
+              {filters.place && (
+                <p className="place">
+                  {filters.place.label} · {filters.place.sub}
+                </p>
+              )}
             </div>
 
             {sorted.length === 0 ? (
               <div className="empty">
                 <HostGlyph size={32} />
                 <h2>Keine Termine</h2>
-                <p>Für diese Auswahl ist nichts eingetragen. Datum oder Pfarrei anpassen.</p>
-                <button type="button" className="btn" style={{ marginTop: "1rem" }} onClick={clearFilters}>
+                <p>
+                  Für diese Auswahl ist nichts eingetragen.
+                  {otherDays > 0 ? ` An anderen Tagen gibt es ${otherDays === 1 ? "einen Termin" : `${otherDays} Termine`}.` : " Bitte Ort oder Art der Feier anpassen."}
+                </p>
+                {otherDays > 0 && (
+                  <button
+                    type="button"
+                    className="btn"
+                    style={{ marginTop: "1rem" }}
+                    onClick={() => {
+                      setPreset("all");
+                      setDay(null);
+                    }}
+                  >
+                    Alle Daten anzeigen ({otherDays})
+                  </button>
+                )}
+                <button type="button" className="btn outline" style={{ marginTop: ".5rem" }} onClick={clearFilters}>
                   Filter zurücksetzen
                 </button>
               </div>
@@ -358,14 +320,6 @@ export function PublicAgendaPage() {
 
       {!desktop && <PublicBottomNav />}
       {!desktop && <SnippetSheet event={selectedEvent} onClose={() => setSelectedId(null)} onOpenParish={openParish} />}
-      <FilterSheet
-        open={filtersOpen}
-        meta={meta}
-        filters={filters}
-        onChange={(patch) => setFilters((f) => ({ ...f, ...patch }))}
-        onClear={clearFilters}
-        onClose={() => setFiltersOpen(false)}
-      />
       <MenuDrawer open={menuOpen} onClose={() => setMenuOpen(false)} />
     </div>
   );

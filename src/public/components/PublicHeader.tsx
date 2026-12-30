@@ -3,14 +3,11 @@ import { BrandMark, Icon } from "../icons";
 
 interface Props {
   subtitle: string;
-  activeFilterCount: number;
-  showFilterButton: boolean;
   showVerse: boolean;
   onOpenMenu: () => void;
-  onOpenFilters: () => void;
 }
 
-export function PublicHeader({ subtitle, activeFilterCount, showFilterButton, showVerse, onOpenMenu, onOpenFilters }: Props) {
+export function PublicHeader({ subtitle, showVerse, onOpenMenu }: Props) {
   return (
     <header className="header">
       <div className="header-row">
@@ -30,14 +27,6 @@ export function PublicHeader({ subtitle, activeFilterCount, showFilterButton, sh
             <Icon name="map" size={16} /> Orte
           </NavLink>
         </nav>
-        {showFilterButton && (
-          <div className="filter-wrap">
-            <button type="button" className="icon-btn" onClick={onOpenFilters} aria-label="Alle Filter">
-              <Icon name="sliders" size={20} />
-            </button>
-            {activeFilterCount > 0 && <span className="badge">{activeFilterCount}</span>}
-          </div>
-        )}
       </div>
       {showVerse && <p className="verse">«Ich bin das Brot des Lebens» — Joh 6,35</p>}
     </header>

@@ -5,7 +5,7 @@ import { EventDetail } from "./EventDetail";
 interface Props {
   event: Event | null;
   onClose: () => void;
-  onOpenParish?: (parish: string) => void;
+  onOpenParish?: (event: Event) => void;
 }
 
 /** Mobile-only bottom sheet for a selected event's detail — desktop shows

@@ -36,29 +36,10 @@ export interface Event {
   has_snippet: boolean;
 }
 
-export interface Meta {
-  documents: { id: number; region: string }[];
-  parishes: string[];
-  categories: string[];
-  cantons: string[];
-}
-
-export interface EventFilters {
-  document_id?: number;
-  parish?: string;
-  category?: string;
-  search?: string;
-  document_region?: string;
-}
-
 export interface MapLocation {
   place: string;
   lat: number;
   lon: number;
   approximate: boolean;
   events: Event[];
-}
-
-export interface MapLocations {
-  locations: MapLocation[];
 }

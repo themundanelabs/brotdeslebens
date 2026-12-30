@@ -7,7 +7,7 @@ import type { Event } from "../../types";
 
 interface Props {
   event: Event;
-  onOpenParish?: (parish: string) => void;
+  onOpenParish?: (event: Event) => void;
 }
 
 export function EventDetail({ event, onOpenParish }: Props) {
@@ -91,7 +91,7 @@ export function EventDetail({ event, onOpenParish }: Props) {
       </div>
 
       {event.parish && onOpenParish && (
-        <button type="button" className="parish-btn" onClick={() => onOpenParish(event.parish!)}>
+        <button type="button" className="parish-btn" onClick={() => onOpenParish(event)}>
           Alle Termine in {event.parish}
         </button>
       )}

@@ -1,0 +1,3071 @@
+[
+{
+"document_region": "ZG",
+"region": "Cham",
+"parish": "Hagendorn",
+"place": "Kloster Frauenthal",
+"map_location": "Kloster Frauenthal, Hagendorn",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kloster Frauenthal Hagendorn"
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Zug",
+"place": "Kirche Gut Hirt",
+"map_location": "Kirche Gut Hirt, Zug",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche Gut Hirt Zug"
+},
+{
+"document_region": "ZG",
+"region": "Cham",
+"parish": "Cham",
+"place": "Pfarrkirche St. Jakob",
+"map_location": "Pfarrkirche St. Jakob, Cham",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz für den Frieden Pfarrkirche St. Jakob Cham"
+},
+{
+"document_region": "ZG",
+"region": "Cham",
+"parish": "Cham",
+"place": "Pfarrkirche St. Jakob",
+"map_location": "Pfarrkirche St. Jakob, Cham",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Pfarrkirche St. Jakob Cham"
+},
+{
+"document_region": "SO",
+"region": "Deitingen",
+"parish": "Deitingen",
+"place": "Kirche Maria Himmelfahrt",
+"map_location": "Kirche Maria Himmelfahrt, Deitingen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier mit Anbetung Kirche Maria Himmelfahrt Deitingen"
+},
+{
+"document_region": "SO",
+"region": "Grenchen",
+"parish": "Grenchen",
+"place": "Josefskapelle",
+"map_location": "Josefskapelle, Grenchen",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Entfällt Josefskapelle Grenchen"
+},
+{
+"document_region": "ZG",
+"region": "Hünenberg",
+"parish": "Hünenberg",
+"place": "Weinrebenkapelle",
+"map_location": "Weinrebenkapelle, Hünenberg",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Weinrebenkapelle Hünenberg"
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Zug",
+"place": "Kirche St. Oswald",
+"map_location": "Kirche St. Oswald, Zug",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Oswald Zug"
+},
+{
+"document_region": "SO",
+"region": "Dulliken",
+"parish": "Dulliken",
+"place": "Alterszentrum Brüggli",
+"map_location": "Alterszentrum Brüggli, Dulliken",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier mit Jobin John Alterszentrum Brüggli Dulliken"
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Zug",
+"place": "Kapuzinerkirche (Seligpreisungen)",
+"map_location": "Kapuzinerkirche (Seligpreisungen), Zug",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kapuzinerkirche (Seligpreisungen) Zug"
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Oberwil",
+"place": "Seniorenzentrum Mülimatt",
+"map_location": "Seniorenzentrum Mülimatt, Oberwil",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Seniorenzentrum Mülimatt Oberwil"
+},
+{
+"document_region": "SO",
+"region": "Dulliken",
+"parish": "Dulliken",
+"place": "Kirche St. Wendelin",
+"map_location": "Kirche St. Wendelin, Dulliken",
+"category": "Konzert / Musik",
+"raw_text": "Neujahrskonzert Jodlerfründe Aaretal Kirche St. Wendelin Dulliken"
+},
+{
+"document_region": "SO",
+"region": "Grenchen",
+"parish": "Grenchen",
+"place": "Josefskapelle",
+"map_location": "Josefskapelle, Grenchen",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Ökum. Friedensgebet Josefskapelle Grenchen"
+},
+{
+"document_region": "ZG",
+"region": "Cham",
+"parish": "Hagendorn",
+"place": "Kloster Frauenthal",
+"map_location": "Kloster Frauenthal, Hagendorn",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Vesper Kloster Frauenthal Hagendorn"
+},
+{
+"document_region": "ZG",
+"region": "Menzingen",
+"parish": "Menzingen",
+"place": "Kloster Gubel",
+"map_location": "Kloster Gubel, Menzingen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kloster Gubel Menzingen"
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Zug",
+"place": "Kapuzinerkirche (Seligpreisungen)",
+"map_location": "Kapuzinerkirche (Seligpreisungen), Zug",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "feierliche Vesper Kapuzinerkirche (Seligpreisungen) Zug"
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Zug",
+"place": "Kirche St. Johannes der Täufer",
+"map_location": "Kirche St. Johannes der Täufer, Zug",
+"category": "Eucharistiefeier",
+"raw_text": "Santa Messa Kirche St. Johannes der Täufer Zug dalle ore 17.30 recita SS. Rosario"
+},
+{
+"document_region": "SO",
+"region": "Erlinsbach (SO)",
+"parish": "Erlinsbach",
+"place": "Pfarrkirche St. Nikolaus",
+"map_location": "Pfarrkirche St. Nikolaus, Erlinsbach",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Pfarrkirche St. Nikolaus Erlinsbach Father Hashbin"
+},
+{
+"document_region": "SO",
+"region": "Kappel (SO)",
+"parish": "Kappel",
+"place": "Kirche St. Barbara",
+"map_location": "Kirche St. Barbara, Kappel",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranzgebet Kirche St. Barbara Kappel"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "Kloster Namen Jesu",
+"map_location": "Kloster Namen Jesu, Solothurn",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kloster Namen Jesu Solothurn Silvester"
+},
+{
+"document_region": "ZG",
+"region": "Unterägeri",
+"parish": "Unterägeri",
+"place": "Marienkirche",
+"map_location": "Marienkirche, Unterägeri",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Meditation Marienkirche Unterägeri"
+},
+{
+"document_region": "ZG",
+"region": "Hünenberg",
+"parish": "Hünenberg",
+"place": "Pfarrkirche Heilig Geist",
+"map_location": "Pfarrkirche Heilig Geist, Hünenberg",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Zazen Meditation Pfarrkirche Heilig Geist Hünenberg"
+},
+{
+"document_region": "SO",
+"region": "Däniken",
+"parish": "Däniken",
+"place": "Kirche St. Josef",
+"map_location": "Kirche St. Josef, Däniken",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier mit Jobin John Kirche St. Josef Däniken"
+},
+{
+"document_region": "SO",
+"region": "Niedergösgen",
+"parish": "Niedergösgen",
+"place": "Schlosskirche St. Antonius",
+"map_location": "Schlosskirche St. Antonius, Niedergösgen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Schlosskirche St. Antonius Niedergösgen Father Bernard"
+},
+{
+"document_region": "ZG",
+"region": "Baar",
+"parish": "Baar",
+"place": "Kapelle St. Anna",
+"map_location": "Kapelle St. Anna, Baar",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Kommunionfeier Kapelle St. Anna Baar"
+},
+{
+"document_region": "SO",
+"region": "Egerkingen",
+"parish": "Egerkingen",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Egerkingen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Martin Egerkingen Anschliessend Mittwochskaffee."
+},
+{
+"document_region": "SO",
+"region": "Kappel (SO)",
+"parish": "Kappel",
+"place": "Kirche St. Barbara",
+"map_location": "Kirche St. Barbara, Kappel",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier mit Priester Konrad Mair Kirche St. Barbara Kappel"
+},
+{
+"document_region": "SO",
+"region": "Niederbuchsiten",
+"parish": "Niederbuchsiten",
+"place": "Kirche St. Nikolaus",
+"map_location": "Kirche St. Nikolaus, Niederbuchsiten",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz Kirche St. Nikolaus Niederbuchsiten"
+},
+{
+"document_region": "SO",
+"region": "Oensingen",
+"parish": "Oensingen",
+"place": "Pfarrkirche St. Georg",
+"map_location": "Pfarrkirche St. Georg, Oensingen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Pfarrkirche St. Georg Oensingen"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Kirche St. Marien",
+"map_location": "Kirche St. Marien, Olten",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Marien Olten anschl. Kaffee"
+},
+{
+"document_region": "ZG",
+"region": "Risch",
+"parish": "Rotkreuz",
+"place": "Kirche U. L. Frau vom Rosenkranz",
+"map_location": "Kirche U. L. Frau vom Rosenkranz, Rotkreuz",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Gottesdienst: fällt aus Kirche U. L. Frau vom Rosenkranz Rotkreuz"
+},
+{
+"document_region": "ZG",
+"region": "Walchwil",
+"parish": "Walchwil",
+"place": "Kirche St. Johannes der Täufer",
+"map_location": "Kirche St. Johannes der Täufer, Walchwil",
+"category": "Eucharistiefeier",
+"raw_text": "ABGESAGT: Eucharistiefeier Kirche St. Johannes der Täufer Walchwil"
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Zug",
+"place": "Kirche St. Johannes der Täufer",
+"map_location": "Kirche St. Johannes der Täufer, Zug",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Kommunionfeier Kirche St. Johannes der Täufer Zug"
+},
+{
+"document_region": "ZG",
+"region": "Unterägeri",
+"parish": "Unterägeri",
+"place": "Marienkirche",
+"map_location": "Marienkirche, Unterägeri",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Gottesdienst entfällt Marienkirche Unterägeri"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Pfarreizentrum St. Marien",
+"map_location": "Pfarreizentrum St. Marien, Olten",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Mittwochskaffee Pfarreizentrum St. Marien Olten Olten"
+},
+{
+"document_region": "SO",
+"region": "Zuchwil",
+"parish": "Zuchwil",
+"place": "Alterszentrum Blumenfeld",
+"map_location": "Alterszentrum Blumenfeld, Zuchwil",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Ref. Gottesdienst Alterszentrum Blumenfeld Zuchwil"
+},
+{
+"document_region": "SO",
+"region": "Hägendorf",
+"parish": "Hägendorf",
+"place": "Seniorenzentrum Untergäu",
+"map_location": "Seniorenzentrum Untergäu, Hägendorf",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier mit Priester Konrad Mair Seniorenzentrum Untergäu Hägendorf"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "St.-Ursen-Kathedrale",
+"map_location": "St.-Ursen-Kathedrale, Solothurn",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Chorgebet St.-Ursen-Kathedrale Solothurn"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "St.-Ursen-Kathedrale",
+"map_location": "St.-Ursen-Kathedrale, Solothurn",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier St.-Ursen-Kathedrale Solothurn"
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Zug",
+"place": "Kirche St. Oswald",
+"map_location": "Kirche St. Oswald, Zug",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Mittagsgebet Kirche St. Oswald Zug"
+},
+{
+"document_region": "SO",
+"region": "Biberist",
+"parish": "Biberist",
+"place": "Alters- und Pflegeheim Heimetblick",
+"map_location": "Alters- und Pflegeheim Heimetblick, Biberist",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier mit Kommunion Alters- und Pflegeheim Heimetblick Biberist"
+},
+{
+"document_region": "SO",
+"region": "Subingen",
+"parish": "Subingen",
+"place": "Kirche St. Urs und Viktor",
+"map_location": "Kirche St. Urs und Viktor, Subingen",
+"category": "Beichte / Versöhnung",
+"raw_text": "Beichtgelegenheit Kirche St. Urs und Viktor Subingen"
+},
+{
+"document_region": "SO",
+"region": "Biberist",
+"parish": "Biberist",
+"place": "Pfarreiheim Biberist",
+"map_location": "Pfarreiheim Biberist, Biberist",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz beten für den Frieden Pfarreiheim Biberist Biberist"
+},
+{
+"document_region": "SO",
+"region": "Kriegstetten",
+"parish": "Kriegstetten",
+"place": "Kirche St. Mauritius",
+"map_location": "Kirche St. Mauritius, Kriegstetten",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz Kirche St. Mauritius Kriegstetten"
+},
+{
+"document_region": "SO",
+"region": "Subingen",
+"parish": "Subingen",
+"place": "Kirche St. Urs und Viktor",
+"map_location": "Kirche St. Urs und Viktor, Subingen",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranzgebet Kirche St. Urs und Viktor Subingen"
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Zug",
+"place": "Schutzengelkapelle",
+"map_location": "Schutzengelkapelle, Zug",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Kein Gottesdienst Schutzengelkapelle Zug"
+},
+{
+"document_region": "SO",
+"region": "Derendingen",
+"parish": "Derendingen",
+"place": "Kirche Herz-Jesu",
+"map_location": "Kirche Herz-Jesu, Derendingen",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranzgebet Kirche Herz-Jesu Derendingen"
+},
+{
+"document_region": "SO",
+"region": "Subingen",
+"parish": "Subingen",
+"place": "Kirche St. Urs und Viktor",
+"map_location": "Kirche St. Urs und Viktor, Subingen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Urs und Viktor Subingen"
+},
+{
+"document_region": "ZG",
+"region": "Oberägeri",
+"parish": "Oberägeri",
+"place": "Kapelle St. Michael",
+"map_location": "Kapelle St. Michael, Oberägeri",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz Kapelle St. Michael Oberägeri"
+},
+{
+"document_region": "SO",
+"region": "Mümliswil-Ramiswil",
+"parish": "Ramiswil",
+"place": "Kirche St. Urs und Viktor",
+"map_location": "Kirche St. Urs und Viktor, Ramiswil",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz Kirche St. Urs und Viktor Ramiswil"
+},
+{
+"document_region": "ZG",
+"region": "Baar",
+"parish": "Baar",
+"place": "Kapelle St. Anna",
+"map_location": "Kapelle St. Anna, Baar",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Molitveni Susret Kapelle St. Anna Baar"
+},
+{
+"document_region": "SO",
+"region": "Stüsslingen",
+"parish": "Stüsslingen",
+"place": "Kirche St. Peter und Paul",
+"map_location": "Kirche St. Peter und Paul, Stüsslingen",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz Kirche St. Peter und Paul Stüsslingen"
+},
+{
+"document_region": "SO",
+"region": "Zuchwil",
+"parish": "Zuchwil",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Zuchwil",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranzgebet Kirche St. Martin Zuchwil"
+},
+{
+"document_region": "SO",
+"region": "Aeschi (SO)",
+"parish": "Aeschi",
+"place": "Kirche St. Anna",
+"map_location": "Kirche St. Anna, Aeschi",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranzgebet Kirche St. Anna Aeschi"
+},
+{
+"document_region": "ZG",
+"region": "Neuheim",
+"parish": "Neuheim",
+"place": "Pfarrkirche Maria Geburt",
+"map_location": "Pfarrkirche Maria Geburt, Neuheim",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "kein Gottesdienst Pfarrkirche Maria Geburt Neuheim"
+},
+{
+"document_region": "SO",
+"region": "Stüsslingen",
+"parish": "Stüsslingen",
+"place": "Kirche St. Peter und Paul",
+"map_location": "Kirche St. Peter und Paul, Stüsslingen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Peter und Paul Stüsslingen Father Bernard"
+},
+{
+"document_region": "SO",
+"region": "Zuchwil",
+"parish": "Zuchwil",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Zuchwil",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Martin Zuchwil"
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Zug",
+"place": "Kirche St. Oswald",
+"map_location": "Kirche St. Oswald, Zug",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "ABGESAGT Kirche St. Oswald Zug"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Kapuzinerkirche",
+"map_location": "Kapuzinerkirche, Olten",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Friedensgebet Kapuzinerkirche Olten"
+},
+{
+"document_region": "SO",
+"region": "Neuendorf",
+"parish": "Neuendorf",
+"place": "Marienkirche",
+"map_location": "Marienkirche, Neuendorf",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Marienkirche Neuendorf Kollekte: Kirchensolidaritätsstiftung Peru."
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Zug",
+"place": "Zentrum Frauensteinmatt",
+"map_location": "Zentrum Frauensteinmatt, Zug",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "kath. Wortgottesdienst mit Kommunionspendung Zentrum Frauensteinmatt Zug"
+},
+{
+"document_region": "ZG",
+"region": "Oberägeri",
+"parish": "Oberägeri",
+"place": "Zentrum Breiten",
+"map_location": "Zentrum Breiten, Oberägeri",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier zum Jahresende mit Pater Ben und Mario Stöckli Zentrum Breiten Oberägeri Ladina Rütti (Violine) und Carl Rütti (Orgel)"
+},
+{
+"document_region": "SO",
+"region": "Oberbuchsiten",
+"parish": "Oberbuchsiten",
+"place": "Marienkirche",
+"map_location": "Marienkirche, Oberbuchsiten",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranzgebet Marienkirche Oberbuchsiten"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Olten",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranzgebet Kirche St. Martin Olten"
+},
+{
+"document_region": "SO",
+"region": "Bettlach",
+"parish": "Bettlach",
+"place": "Kirche St. Klemenz",
+"map_location": "Kirche St. Klemenz, Bettlach",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Ökum. Gottesdienst zum Jahresabschluss mit Thomas Wehrli und Stephan Hagenow Kirche St. Klemenz Bettlach Anschliessend Apéro zum Jahreswechsel."
+},
+{
+"document_region": "SO",
+"region": "Langendorf",
+"parish": "Langendorf",
+"place": "Ref. Kirche Langendorf",
+"map_location": "Ref. Kirche Langendorf, Langendorf",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Ökum. Gottesdienst zum Jahreswechsel Ref. Kirche Langendorf Langendorf"
+},
+{
+"document_region": "SO",
+"region": "Lohn-Ammannsegg",
+"parish": "Lohn-Ammannsegg",
+"place": "Guthirtkirche",
+"map_location": "Guthirtkirche, Lohn-Ammannsegg",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier zum Jahresende Guthirtkirche Lohn-Ammannsegg"
+},
+{
+"document_region": "ZG",
+"region": "Oberägeri",
+"parish": "Oberägeri",
+"place": "Pfarrkirche St. Peter und Paul",
+"map_location": "Pfarrkirche St. Peter und Paul, Oberägeri",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier zum Jahresende mit Pater Ben und Mario Stöckli (Predigt) Pfarrkirche St. Peter und Paul Oberägeri Ladina Rütti (Violine) und Carl Rütti (Orgel)"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "Kloster Namen Jesu",
+"map_location": "Kloster Namen Jesu, Solothurn",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Dankesvesper Kloster Namen Jesu Solothurn Neujahr"
+},
+{
+"document_region": "SO",
+"region": "Welschenrohr-Gänsbrunnen",
+"parish": "Welschenrohr",
+"place": "Reformierte Kirche Welschenrohr",
+"map_location": "Reformierte Kirche Welschenrohr, Welschenrohr",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Ökumenischer Gottesdienst zum Jahresabschluss Reformierte Kirche Welschenrohr Welschenrohr"
+},
+{
+"document_region": "SO",
+"region": "Wolfwil",
+"parish": "Wolfwil",
+"place": "Kirche Mariä Himmelfahrt",
+"map_location": "Kirche Mariä Himmelfahrt, Wolfwil",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Andacht zum Jahreswechsel Kirche Mariä Himmelfahrt Wolfwil Opfer: Epiphanieopfer für Kirchenrestaurationen."
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Zug",
+"place": "Alterszentrum Herti",
+"map_location": "Alterszentrum Herti, Zug",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Kein Gottesdienst Alterszentrum Herti Zug"
+},
+{
+"document_region": "SO",
+"region": "Deitingen",
+"parish": "Deitingen",
+"place": "Kirche Maria Himmelfahrt",
+"map_location": "Kirche Maria Himmelfahrt, Deitingen",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranzgebet Kirche Maria Himmelfahrt Deitingen"
+},
+{
+"document_region": "SO",
+"region": "Hägendorf",
+"parish": "Hägendorf",
+"place": "Kirche St. Gervasius und Protasius",
+"map_location": "Kirche St. Gervasius und Protasius, Hägendorf",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier mit Priester Konrad Mair Kirche St. Gervasius und Protasius Hägendorf"
+},
+{
+"document_region": "ZG",
+"region": "Steinhausen",
+"parish": "Steinhausen",
+"place": "Reformierte Kirche Steinhausen",
+"map_location": "Reformierte Kirche Steinhausen, Steinhausen",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Ökum. Silvestergottesdienst Reformierte Kirche Steinhausen Steinhausen Abendmahl · Ruedi Odermatt · Markus Sahli)"
+},
+{
+"document_region": "ZG",
+"region": "Walchwil",
+"parish": "Walchwil",
+"place": "Kirche St. Johannes der Täufer",
+"map_location": "Kirche St. Johannes der Täufer, Walchwil",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Dankgottesdienst mit Kaplan Leopold Kaiser Kirche St. Johannes der Täufer Walchwil"
+},
+{
+"document_region": "ZG",
+"region": "Baar",
+"parish": "Baar",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Baar",
+"category": "Eucharistiefeier",
+"raw_text": "S. Messa con adorazione eucaristica Kirche St. Martin Baar"
+},
+{
+"document_region": "SO",
+"region": "Erlinsbach (SO)",
+"parish": "Erlinsbach",
+"place": "Pfarrkirche St. Nikolaus",
+"map_location": "Pfarrkirche St. Nikolaus, Erlinsbach",
+"category": "Beichte / Versöhnung",
+"raw_text": "Beichtgelegenheit Pfarrkirche St. Nikolaus Erlinsbach"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Olten",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Kommunionfeier Kirche St. Martin Olten"
+},
+{
+"document_region": "SO",
+"region": "Schönenwerd",
+"parish": "Schönenwerd",
+"place": "Stiftskirche (christkatholisch)",
+"map_location": "Stiftskirche (christkatholisch), Schönenwerd",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Ökumenischer Gottesdienst mit Joachim Köhn Stiftskirche (christkatholisch) Schönenwerd Daniel Müller · Kaplan Ilya sowie dem Elferteam"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "Franziskanerkirche",
+"map_location": "Franziskanerkirche, Solothurn",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Ökum. Feier zum Jahreswechsel Franziskanerkirche Solothurn"
+},
+{
+"document_region": "SO",
+"region": "Zuchwil",
+"parish": "Zuchwil",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Zuchwil",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Gebetsfeier (kroatisch) Kirche St. Martin Zuchwil"
+},
+{
+"document_region": "SO",
+"region": "Erlinsbach (SO)",
+"parish": "Erlinsbach",
+"place": "Pfarrkirche St. Nikolaus",
+"map_location": "Pfarrkirche St. Nikolaus, Erlinsbach",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Eucharistische Anbetung Pfarrkirche St. Nikolaus Erlinsbach"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "St.-Ursen-Kathedrale",
+"map_location": "St.-Ursen-Kathedrale, Solothurn",
+"category": "Konzert / Musik",
+"raw_text": "Orgelkonzert zum Jahreswechsel St.-Ursen-Kathedrale Solothurn Mit Organist Jakob Schönborn-Dietz."
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Zug",
+"place": "Kirche St. Johannes der Täufer",
+"map_location": "Kirche St. Johannes der Täufer, Zug",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Keine Meditation in STILLE Kirche St. Johannes der Täufer Zug"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "Kloster Visitation",
+"map_location": "Kloster Visitation, Solothurn",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kloster Visitation Solothurn"
+},
+{
+"document_region": "ZG",
+"region": "Cham",
+"parish": "Cham",
+"place": "Kloster Heiligkreuz",
+"map_location": "Kloster Heiligkreuz, Cham",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Festgottesdienst Kloster Heiligkreuz Cham"
+},
+{
+"document_region": "SO",
+"region": "Mümliswil-Ramiswil",
+"parish": "Mümliswil",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Mümliswil",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Martin Mümliswil Musikalisch wird der Gottesdienst durch Rolf Bögli, Cello, und Simon Haefely, Orgel, begleitet. Kollekte: Verein Friedensdorf Broc."
+},
+{
+"document_region": "ZG",
+"region": "Unterägeri",
+"parish": "Unterägeri",
+"place": "Pfarrkirche Heilige Familie",
+"map_location": "Pfarrkirche Heilige Familie, Unterägeri",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Pfarrkirche Heilige Familie Unterägeri P. Ben Kintchimon · Kollekte: Ein Bett für Obdachlose"
+},
+{
+"document_region": "SO",
+"region": "Wangen bei Olten",
+"parish": "Wangen",
+"place": "Kirche St. Gallus",
+"map_location": "Kirche St. Gallus, Wangen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier zum neuen Jahr mit Basil Okeke Kirche St. Gallus Wangen"
+},
+{
+"document_region": "SO",
+"region": "Winznau",
+"parish": "Winznau",
+"place": "Kirche St. Karl Borromäus",
+"map_location": "Kirche St. Karl Borromäus, Winznau",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Neujahrsgottesdienst Kirche St. Karl Borromäus Winznau Am Neujahrstag laden wir ein zum feierlichen Gottesdienst zum Beginn des neuen Jahres. Anschliessend stossen wir auf das Jahr 2027 an."
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Zug",
+"place": "Kirche Gut Hirt",
+"map_location": "Kirche Gut Hirt, Zug",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Festgottesdienst zu Neujahr Kirche Gut Hirt Zug Predigt: Kurt Schaller Musik: Kyungbin Duay (Sopran), Verena Zemp (Orgel) – Werke von Camille Saint-Saens"
+},
+{
+"document_region": "SO",
+"region": "Derendingen",
+"parish": "Derendingen",
+"place": "Kirche Herz-Jesu",
+"map_location": "Kirche Herz-Jesu, Derendingen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier (tamilisch) Kirche Herz-Jesu Derendingen"
+},
+{
+"document_region": "SO",
+"region": "Kestenholz",
+"parish": "Kestenholz",
+"place": "Pfarrkirche Kestenholz",
+"map_location": "Pfarrkirche Kestenholz, Kestenholz",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesdienst mit Kommunionfeier Pfarrkirche Kestenholz Kestenholz Kollekte: Friedensdorf «Broc»."
+},
+{
+"document_region": "SO",
+"region": "Walterswil (SO)",
+"parish": "Walterswil",
+"place": "Kirche St. Josef",
+"map_location": "Kirche St. Josef, Walterswil",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier mit Jobin John Kirche St. Josef Walterswil anschliessend · Neujahrsapéro"
+},
+{
+"document_region": "SO",
+"region": "Wolfwil",
+"parish": "Wolfwil",
+"place": "Kirche Mariä Himmelfahrt",
+"map_location": "Kirche Mariä Himmelfahrt, Wolfwil",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche Mariä Himmelfahrt Wolfwil Opfer: Radio Maria."
+},
+{
+"document_region": "ZG",
+"region": "Menzingen",
+"parish": "Menzingen",
+"place": "Pfarrkirche St. Johannes der Täufer",
+"map_location": "Pfarrkirche St. Johannes der Täufer, Menzingen",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Festgottesdienst mit Christof Arnold Pfarrkirche St. Johannes der Täufer Menzingen Musik: Mirjam Walker (Flöte), Trix Gubser (Orgel)"
+},
+{
+"document_region": "ZG",
+"region": "Unterägeri",
+"parish": "Unterägeri",
+"place": "Zentrum Chlösterli",
+"map_location": "Zentrum Chlösterli, Unterägeri",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Zentrum Chlösterli Unterägeri Othmar Kähli"
+},
+{
+"document_region": "SO",
+"region": "Balsthal",
+"parish": "Balsthal",
+"place": "Pfarrkirche St. Marien",
+"map_location": "Pfarrkirche St. Marien, Balsthal",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Pfarrkirche St. Marien Balsthal Der Gottesdienst wird von Rolf Bögli, Cello, und Simon Haefely, Orgel, musikalisch mitgestaltet. Kollekte: Verein Friedensdorf, Broc. Anschliessend Apéro im Pfarreiheim. Wir stossen gemeinsam auf das neue Jahr an."
+},
+{
+"document_region": "SO",
+"region": "Erlinsbach (SO)",
+"parish": "Erlinsbach",
+"place": "Alterszentrum Mühlefeld",
+"map_location": "Alterszentrum Mühlefeld, Erlinsbach",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Kein Gottesdienst Alterszentrum Mühlefeld Erlinsbach"
+},
+{
+"document_region": "SO",
+"region": "Gunzgen",
+"parish": "Gunzgen",
+"place": "Kirche St. Katharina",
+"map_location": "Kirche St. Katharina, Gunzgen",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Neujahrsgottesdienst mit Diakon Waldemar Cupa Kirche St. Katharina Gunzgen"
+},
+{
+"document_region": "SO",
+"region": "Matzendorf",
+"parish": "Matzendorf",
+"place": "Kirche St. Pankratius",
+"map_location": "Kirche St. Pankratius, Matzendorf",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Pankratius Matzendorf Segnung Dreikönigswasser."
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Zug",
+"place": "Kirche St. Johannes der Täufer",
+"map_location": "Kirche St. Johannes der Täufer, Zug",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Neujahrs-Gottesdienst Kirche St. Johannes der Täufer Zug Gestaltung: Roman Ambühl"
+},
+{
+"document_region": "SO",
+"region": "Luterbach",
+"parish": "Luterbach",
+"place": "Kirche St. Josef",
+"map_location": "Kirche St. Josef, Luterbach",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier mit Pascal Eng und der Chorgruppe Kirche St. Josef Luterbach"
+},
+{
+"document_region": "SO",
+"region": "Obergösgen",
+"parish": "Obergösgen",
+"place": "Kirche Maria Königin",
+"map_location": "Kirche Maria Königin, Obergösgen",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Neujahrsgottesdienst Kirche Maria Königin Obergösgen Am Neujahrstag laden wir ein zum feierlichen Gottesdienst zum Beginn des neuen Jahres. In dieser Feier wird Wein gesegnet und so stossen wir nach dem Gottesdienst auf das Jahr 2027 an."
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Olten",
+"category": "Eucharistiefeier",
+"raw_text": "Santa Messa in Italiano Kirche St. Martin Olten"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "Kirche St. Marien",
+"map_location": "Kirche St. Marien, Solothurn",
+"category": "Eucharistiefeier",
+"raw_text": "Hl. Messe der kroatischsprachigen Mission Kirche St. Marien Solothurn"
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Oberwil",
+"place": "Kirche Bruder Klaus",
+"map_location": "Kirche Bruder Klaus, Oberwil",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier zum neuen Jahr Kirche Bruder Klaus Oberwil Gestaltung: Jacqueline Meier und Pater Simon, Epiphaniekollekte für Kirchenrestaurationen"
+},
+{
+"document_region": "ZG",
+"region": "Steinhausen",
+"parish": "Steinhausen",
+"place": "Zentrum Chilematt",
+"map_location": "Zentrum Chilematt, Steinhausen",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Interreligiöses Friedensgebet zum Weltfriedenstag Zentrum Chilematt Steinhausen Wortfeier, Ruedi Odermatt, Hubertus · Kuhns · Hajrudin Mujkanovic)"
+},
+{
+"document_region": "ZG",
+"region": "Baar",
+"parish": "Allenwinden",
+"place": "Kirche St. Wendelin",
+"map_location": "Kirche St. Wendelin, Allenwinden",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Lichterfeier Kirche St. Wendelin Allenwinden Silke Röbig und Dominic Theiler · anschl. Anstossen auf’s Neue Jahr"
+},
+{
+"document_region": "ZG",
+"region": "Hünenberg",
+"parish": "Hünenberg",
+"place": "Reformiertes Kirchenzentrum",
+"map_location": "Reformiertes Kirchenzentrum, Hünenberg",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "ökum. Gottesdienst mit Christian Kelter und ref. Pfarrerin Jrene Reformiertes Kirchenzentrum Hünenberg Bianchi · Mitwirkung: Esther Schmid, Klavier, Anette Knierim, Cello Kollekte: Krebsliga Schweiz anschliessend Apéro im Heirisaal"
+},
+{
+"document_region": "SO",
+"region": "Kriegstetten",
+"parish": "Kriegstetten",
+"place": "Kirche St. Mauritius",
+"map_location": "Kirche St. Mauritius, Kriegstetten",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier mit Kommunion Kirche St. Mauritius Kriegstetten Für den ganzen Pastoralraum Mit anschl. Neujahrsumtrunk."
+},
+{
+"document_region": "SO",
+"region": "Niederbuchsiten",
+"parish": "Niederbuchsiten",
+"place": "Kirche St. Nikolaus",
+"map_location": "Kirche St. Nikolaus, Niederbuchsiten",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Neujahr Kommunionfeier Kirche St. Nikolaus Niederbuchsiten Gottesdienstleitung: Thomas Weber. Kollekte: Epiphaniekollekte für Kirchenrestaurationen (Inländische Mission). Gestaltung mit Toggenburger Hausorgeltänzen. Anschliessend (18 Uhr) Neujahrsapéro im Forum St. Nikolaus."
+},
+{
+"document_region": "SO",
+"region": "Niedergösgen",
+"parish": "Niedergösgen",
+"place": "Schlosskirche St. Antonius",
+"map_location": "Schlosskirche St. Antonius, Niedergösgen",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Festgottesdienst mit Weinsegnung Schlosskirche St. Antonius Niedergösgen Am 1. Januar 2027, 17 Uhr, feiern wir den traditionellen Festgottesdienst zum neuen Jahr. Im Anschluss sind alle herzlich zum Glühwein-Apéro eingeladen. Zmorge der FMG"
+},
+{
+"document_region": "ZG",
+"region": "Oberägeri",
+"parish": "Oberägeri",
+"place": "Pfarrkirche St. Peter und Paul",
+"map_location": "Pfarrkirche St. Peter und Paul, Oberägeri",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Neujahrsgottesdienst Pfarrkirche St. Peter und Paul Oberägeri ökumenischer · anschliessend Apéro in der Maienmatt"
+},
+{
+"document_region": "SO",
+"region": "Oberbuchsiten",
+"parish": "Oberbuchsiten",
+"place": "Marienkirche",
+"map_location": "Marienkirche, Oberbuchsiten",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier zum Jahresbeginn Marienkirche Oberbuchsiten Der Gottesdienst wird von Monika Villanpara an der Orgel und Barbara Junker an der Querflöte musikalisch mitgestaltet. Kollekte: Passantenhilfe."
+},
+{
+"document_region": "ZG",
+"region": "Risch",
+"parish": "Rotkreuz",
+"place": "Kirche U. L. Frau vom Rosenkranz",
+"map_location": "Kirche U. L. Frau vom Rosenkranz, Rotkreuz",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "ökum. Pastoralraumgottesdienst mit Aussendung der Sternsinger (K) Kirche U. L. Frau vom Rosenkranz Rotkreuz Michèle Adam · Corinna Boldt · Orgel · Giuseppe Raccuglia · anschliessend · Glühwein und Punsch am Feuer"
+},
+{
+"document_region": "SO",
+"region": "Selzach",
+"parish": "Selzach",
+"place": "Kirche Maria Himmelfahrt",
+"map_location": "Kirche Maria Himmelfahrt, Selzach",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche Maria Himmelfahrt Selzach Anschliessend Apéro im Gemeindezentrum"
+},
+{
+"document_region": "SO",
+"region": "Feldbrunnen-St. Niklaus",
+"parish": "St. Niklaus",
+"place": "Kirche St. Niklaus",
+"map_location": "Kirche St. Niklaus, St. Niklaus",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier Kirche St. Niklaus St. Niklaus Predigt und Liturgie: Stefan Keiser. Kollekte: Aktion Sternsingen."
+},
+{
+"document_region": "ZG",
+"region": "Walchwil",
+"parish": "Walchwil",
+"place": "Alterswohnheim Mütschi",
+"map_location": "Alterswohnheim Mütschi, Walchwil",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Alterswohnheim Mütschi Walchwil"
+},
+{
+"document_region": "SO",
+"region": "Grenchen",
+"parish": "Grenchen",
+"place": "Kirche St. Eusebius",
+"map_location": "Kirche St. Eusebius, Grenchen",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier zum Jahresanfang mit Thomas Wehrli Kirche St. Eusebius Grenchen"
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Zug",
+"place": "Liebfrauenkapelle",
+"map_location": "Liebfrauenkapelle, Zug",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "ABGESAGT Liebfrauenkapelle Zug"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "Jesuitenkirche",
+"map_location": "Jesuitenkirche, Solothurn",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz Jesuitenkirche Solothurn Mit der Männerkongregation Mariä Himmelfahrt."
+},
+{
+"document_region": "SO",
+"region": "Härkingen",
+"parish": "Härkingen",
+"place": "Kirche Härkingen",
+"map_location": "Kirche Härkingen, Härkingen",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Ökumenisches Friedensgebet Kirche Härkingen Härkingen"
+},
+{
+"document_region": "SO",
+"region": "Aedermannsdorf",
+"parish": "Aedermannsdorf",
+"place": "Kirche Aedermannsdorf",
+"map_location": "Kirche Aedermannsdorf, Aedermannsdorf",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche Aedermannsdorf Aedermannsdorf Segnung Dreikönigswasser, Verabschiedung Ministranten, mitgestaltet von einer Kleinformation der MG Konkordia Aedermannsdorf, anschliessend Apéro."
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "Jesuitenkirche",
+"map_location": "Jesuitenkirche, Solothurn",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Jesuitenkirche Solothurn Jahrzeit: Madeleine Bracher-Rennhard; François und Marie Bachmann-Wirth; François Bachmann (jun.); Thi My und Tat Tao Nguyen; Elisabeth Gasser."
+},
+{
+"document_region": "SO",
+"region": "Lommiswil",
+"parish": "Lommiswil",
+"place": "Kirche St. German",
+"map_location": "Kirche St. German, Lommiswil",
+"category": "Kinder / Jugend / Familie",
+"raw_text": "Aussendung Sternsinger Kirche St. German Lommiswil"
+},
+{
+"document_region": "SO",
+"region": "Schönenwerd",
+"parish": "Schönenwerd",
+"place": "Kirche Maria Himmelfahrt",
+"map_location": "Kirche Maria Himmelfahrt, Schönenwerd",
+"category": "Eucharistiefeier",
+"raw_text": "Santa Messa in italiano (italienische Mission) Kirche Maria Himmelfahrt Schönenwerd"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "Kirche St. Marien",
+"map_location": "Kirche St. Marien, Solothurn",
+"category": "Beichte / Versöhnung",
+"raw_text": "Beichte Kirche St. Marien Solothurn Vikar Roy Jelahu."
+},
+{
+"document_region": "ZG",
+"region": "Zug",
+"parish": "Zug",
+"place": "Kirche Gut Hirt",
+"map_location": "Kirche Gut Hirt, Zug",
+"category": "Beichte / Versöhnung",
+"raw_text": "Sakrament der Versöhnung Kirche Gut Hirt Zug"
+},
+{
+"document_region": "SO",
+"region": "Fulenbach",
+"parish": "Fulenbach",
+"place": "Kirche St. Stephan",
+"map_location": "Kirche St. Stephan, Fulenbach",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Stephan Fulenbach Kollekte: Epiphaniekollekte für Kirchenrestaurationen."
+},
+{
+"document_region": "SO",
+"region": "Härkingen",
+"parish": "Härkingen",
+"place": "Kirche Härkingen",
+"map_location": "Kirche Härkingen, Härkingen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche Härkingen Härkingen Kein GD in Härkingen"
+},
+{
+"document_region": "SO",
+"region": "Mümliswil-Ramiswil",
+"parish": "Ramiswil",
+"place": "Kirche St. Urs und Viktor",
+"map_location": "Kirche St. Urs und Viktor, Ramiswil",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Urs und Viktor Ramiswil"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "Kirche St. Marien",
+"map_location": "Kirche St. Marien, Solothurn",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz Kirche St. Marien Solothurn"
+},
+{
+"document_region": "SO",
+"region": "Trimbach",
+"parish": "Trimbach",
+"place": "Kirche St. Mauritius",
+"map_location": "Kirche St. Mauritius, Trimbach",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Mauritius Trimbach Basil Okeke"
+},
+{
+"document_region": "SO",
+"region": "Aeschi (SO)",
+"parish": "Aeschi",
+"place": "Kirche St. Anna",
+"map_location": "Kirche St. Anna, Aeschi",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier mit Anoop Thomas Kirche St. Anna Aeschi Jahrzeit: Lony Felder-Scheidegger. ERSCHEINUNG DES HERRN"
+},
+{
+"document_region": "SO",
+"region": "Lostorf",
+"parish": "Lostorf",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Lostorf",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Martin Lostorf Father Bernard · anschliessend Anstossen aufs neue Jahr"
+},
+{
+"document_region": "SO",
+"region": "Hauenstein-Ifenthal",
+"parish": "Ifenthal",
+"place": "Kirche St. Katharina",
+"map_location": "Kirche St. Katharina, Ifenthal",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Katharina Ifenthal Basil Okeke"
+},
+{
+"document_region": "SO",
+"region": "Kestenholz",
+"parish": "Kestenholz",
+"place": "Pfarrkirche Kestenholz",
+"map_location": "Pfarrkirche Kestenholz, Kestenholz",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Pfarrkirche Kestenholz Kestenholz Jahrzeit: Maria Rudolf von Rohr. Kollekte: Epiphaniekollekte für Kirchenrestaurationen (Inländische Mission)."
+},
+{
+"document_region": "SO",
+"region": "Laupersdorf",
+"parish": "Laupersdorf",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Laupersdorf",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Martin Laupersdorf Segnung Dreikönigswasser und Türkleber für das Sternsingen."
+},
+{
+"document_region": "SO",
+"region": "Neuendorf",
+"parish": "Neuendorf",
+"place": "Marienkirche",
+"map_location": "Marienkirche, Neuendorf",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Kommunionfeier Marienkirche Neuendorf Kollekte: Epiphanieopfer. Es singt der Kirchenchor."
+},
+{
+"document_region": "SO",
+"region": "Holderbank (SO)",
+"parish": "Holderbank",
+"place": "Kirche Holderbank",
+"map_location": "Kirche Holderbank, Holderbank",
+"category": "Eucharistiefeier",
+"raw_text": "Neujahrsgottesdienst / Eucharistiefeier Kirche Holderbank Holderbank Kollekte: Epiphanieopfer für Kirchenrestaurationen (Inländische Mission)."
+},
+{
+"document_region": "SO",
+"region": "Mümliswil-Ramiswil",
+"parish": "Mümliswil",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Mümliswil",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesdienst mit Kommunionfeier, Liturgiegruppe Kirche St. Martin Mümliswil Kollekte: Epiphanieopfer für Kirchenrestaurationen (Inländische Mission)."
+},
+{
+"document_region": "SO",
+"region": "Bettlach",
+"parish": "Bettlach",
+"place": "Kirche St. Klemenz",
+"map_location": "Kirche St. Klemenz, Bettlach",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier mit Wieslaw Reglinski Kirche St. Klemenz Bettlach"
+},
+{
+"document_region": "SO",
+"region": "Lohn-Ammannsegg",
+"parish": "Lohn-Ammannsegg",
+"place": "Guthirtkirche",
+"map_location": "Guthirtkirche, Lohn-Ammannsegg",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier mit Kommunion Guthirtkirche Lohn-Ammannsegg"
+},
+{
+"document_region": "SO",
+"region": "Lommiswil",
+"parish": "Lommiswil",
+"place": "Kirche St. German",
+"map_location": "Kirche St. German, Lommiswil",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. German Lommiswil Mit den Sternsingern Jahrzeit: Rosina Rölli-Meier."
+},
+{
+"document_region": "SO",
+"region": "Wangen bei Olten",
+"parish": "Wangen",
+"place": "Kirche St. Gallus",
+"map_location": "Kirche St. Gallus, Wangen",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Gottesdienst mit Andrea Allemann Kirche St. Gallus Wangen Jahrzeit für: Hans-Peter Künzli-Kopp. Kollekte: Epiphaniekollekte für Kirchenrestaurationen Herzlichen Dank!"
+},
+{
+"document_region": "SO",
+"region": "Niederbuchsiten",
+"parish": "Niederbuchsiten",
+"place": "Kirche St. Nikolaus",
+"map_location": "Kirche St. Nikolaus, Niederbuchsiten",
+"category": "Kinder / Jugend / Familie",
+"raw_text": "Aussendung der Sternsinger Kommunionfeier Kirche St. Nikolaus Niederbuchsiten Gottesdienstleitung: Thomas Weber. Kollekte: Sternsingeraktion."
+},
+{
+"document_region": "SO",
+"region": "Stüsslingen",
+"parish": "Stüsslingen",
+"place": "Ref. Kirchgemeindehaus",
+"map_location": "Ref. Kirchgemeindehaus, Stüsslingen",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "ökumenischer Neujahrsgottesdienst Ref. Kirchgemeindehaus Stüsslingen mit persönlichem Segen · Stefan Wagner · Andrea-Maria Inauen · Kollekte: ökumenisches Projekt anschliessend Apéro"
+},
+{
+"document_region": "SO",
+"region": "Subingen",
+"parish": "Subingen",
+"place": "Kirche St. Urs und Viktor",
+"map_location": "Kirche St. Urs und Viktor, Subingen",
+"category": "Kinder / Jugend / Familie",
+"raw_text": "Ökum. Familiengottesdienst Kirche St. Urs und Viktor Subingen"
+},
+{
+"document_region": "SO",
+"region": "Balsthal",
+"parish": "Balsthal",
+"place": "Pfarrkirche St. Marien",
+"map_location": "Pfarrkirche St. Marien, Balsthal",
+"category": "Kinder / Jugend / Familie",
+"raw_text": "Familiefiir, Fiire mit de Chliine, Eucharistiefeier mit Sternsinger- und Kindersegen Pfarrkirche St. Marien Balsthal (siehe Mitteilungen) Kollekte: Epiphanieopfer für Kirchenrestaurationen (Inländische Mission)."
+},
+{
+"document_region": "SO",
+"region": "Herbetswil",
+"parish": "Herbetswil",
+"place": "Kirche St. Johannes",
+"map_location": "Kirche St. Johannes, Herbetswil",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Johannes Herbetswil Segnung Dreikönigswasser."
+},
+{
+"document_region": "BL",
+"region": "Langenbruck",
+"parish": "Langenbruck",
+"place": "Kath. Kirche Langenbruck",
+"map_location": "Kath. Kirche Langenbruck, Langenbruck",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Dreikönigswassersegnung Kath. Kirche Langenbruck Langenbruck Einer alten Tradition folgend, segnen wir das Dreikönigswasser. Bitte bringen Sie Ihr eigenes Fläschchen mit, damit Sie nach dem Gottesdienst das gesegnete Wasser abfüllen können."
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "Kloster Namen Jesu",
+"map_location": "Kloster Namen Jesu, Solothurn",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Festgottesdienst Kloster Namen Jesu Solothurn"
+},
+{
+"document_region": "SO",
+"region": "Gerlafingen",
+"parish": "Gerlafingen",
+"place": "Kirche Bruder Klaus",
+"map_location": "Kirche Bruder Klaus, Gerlafingen",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier mit Kommunion Kirche Bruder Klaus Gerlafingen"
+},
+{
+"document_region": "SO",
+"region": "Grenchen",
+"parish": "Grenchen",
+"place": "Kirche St. Eusebius",
+"map_location": "Kirche St. Eusebius, Grenchen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier mit Wieslaw Reglinski Kirche St. Eusebius Grenchen"
+},
+{
+"document_region": "SO",
+"region": "Oberdorf (SO)",
+"parish": "Oberdorf",
+"place": "Wallfahrtskirche Maria Himmelfahrt",
+"map_location": "Wallfahrtskirche Maria Himmelfahrt, Oberdorf",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Wallfahrtskirche Maria Himmelfahrt Oberdorf"
+},
+{
+"document_region": "SO",
+"region": "Grenchen",
+"parish": "Grenchen",
+"place": "Nikolauskapelle Staad",
+"map_location": "Nikolauskapelle Staad, Grenchen",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Lichtblick mit Thomas Wehrli Nikolauskapelle Staad Grenchen"
+},
+{
+"document_region": "SO",
+"region": "Oberdorf (SO)",
+"parish": "Oberdorf",
+"place": "Wallfahrtskirche Maria Himmelfahrt",
+"map_location": "Wallfahrtskirche Maria Himmelfahrt, Oberdorf",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz Wallfahrtskirche Maria Himmelfahrt Oberdorf"
+},
+{
+"document_region": "SO",
+"region": "Stüsslingen",
+"parish": "Stüsslingen",
+"place": "Kirche St. Peter und Paul",
+"map_location": "Kirche St. Peter und Paul, Stüsslingen",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Stille Meditation „zur inneren Quelle finden“ Kirche St. Peter und Paul Stüsslingen"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "Jesuitenkirche",
+"map_location": "Jesuitenkirche, Solothurn",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Adoray-Lobpreis Jesuitenkirche Solothurn Gebetsabend für Jugendliche von 15 bis 35 Jahren."
+},
+{
+"document_region": "SO",
+"region": "Luterbach",
+"parish": "Luterbach",
+"place": "Restaurant Krone",
+"map_location": "Restaurant Krone, Luterbach",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Ökumenischer Seniorenmittagstisch Restaurant Krone Luterbach Wir heissen Sie herzlich willkommen am Mittagstisch. Auskunft: Ursula Flückiger, 032 682 33 18. St.-Josefs-Treff"
+},
+{
+"document_region": "SO",
+"region": "Stüsslingen",
+"parish": "Stüsslingen",
+"place": "Pfarreisäli",
+"map_location": "Pfarreisäli, Stüsslingen",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Zäme lisme för Flüchtling Pfarreisäli Stüsslingen"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Pfarreizentrum St. Marien",
+"map_location": "Pfarreizentrum St. Marien, Olten",
+"category": "Konzert / Musik",
+"raw_text": "Probe Kinder- und Jugendchor St. Marien Pfarreizentrum St. Marien Olten Olten"
+},
+{
+"document_region": "SO",
+"region": "Balsthal",
+"parish": "Balsthal",
+"place": "Pfarrkirche St. Marien",
+"map_location": "Pfarrkirche St. Marien, Balsthal",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranzgebet für den Frieden und für die verstorbenen Mitglieder der KAB Pfarrkirche St. Marien Balsthal Anschliessend Dreikönigshock im Pfarreiheim (siehe Mitteilungen)."
+},
+{
+"document_region": "SO",
+"region": "Dulliken",
+"parish": "Dulliken",
+"place": "Kirche St. Wendelin",
+"map_location": "Kirche St. Wendelin, Dulliken",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz Kirche St. Wendelin Dulliken"
+},
+{
+"document_region": "SO",
+"region": "Trimbach",
+"parish": "Trimbach",
+"place": "Pfarreisaal Kirchfeld",
+"map_location": "Pfarreisaal Kirchfeld, Trimbach",
+"category": "Konzert / Musik",
+"raw_text": "Probe Kinder- und Jugendchor St. Mauritius Pfarreisaal Kirchfeld Trimbach"
+},
+{
+"document_region": "SO",
+"region": "Selzach",
+"parish": "Selzach",
+"place": "Kirche Maria Himmelfahrt",
+"map_location": "Kirche Maria Himmelfahrt, Selzach",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz Kirche Maria Himmelfahrt Selzach"
+},
+{
+"document_region": "SO",
+"region": "Kestenholz",
+"parish": "Kestenholz",
+"place": "Pfarrkirche Kestenholz",
+"map_location": "Pfarrkirche Kestenholz, Kestenholz",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranzgebet Pfarrkirche Kestenholz Kestenholz"
+},
+{
+"document_region": "SO",
+"region": "Lommiswil",
+"parish": "Lommiswil",
+"place": "Kirche St. German",
+"map_location": "Kirche St. German, Lommiswil",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Anbetung Kirche St. German Lommiswil"
+},
+{
+"document_region": "SO",
+"region": "Oensingen",
+"parish": "Oensingen",
+"place": "Pfarrkirche St. Georg",
+"map_location": "Pfarrkirche St. Georg, Oensingen",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz Pfarrkirche St. Georg Oensingen"
+},
+{
+"document_region": "SO",
+"region": "Wolfwil",
+"parish": "Wolfwil",
+"place": "Kirche Mariä Himmelfahrt",
+"map_location": "Kirche Mariä Himmelfahrt, Wolfwil",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz Kirche Mariä Himmelfahrt Wolfwil"
+},
+{
+"document_region": "SO",
+"region": "Grenchen",
+"parish": "Grenchen",
+"place": "Josefskapelle",
+"map_location": "Josefskapelle, Grenchen",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier mit Thomas Wehrli Josefskapelle Grenchen"
+},
+{
+"document_region": "SO",
+"region": "Langendorf",
+"parish": "Langendorf",
+"place": "Christuskirche (Ökumenisches Kirchenzentrum)",
+"map_location": "Christuskirche (Ökumenisches Kirchenzentrum), Langendorf",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Christuskirche (Ökumenisches Kirchenzentrum) Langendorf Vorher: Rosenkranz."
+},
+{
+"document_region": "SO",
+"region": "Rüttenen",
+"parish": "Rüttenen",
+"place": "Rüttenen (Ort im Pfarreiblatt nicht genauer genannt)",
+"map_location": "Rüttenen (Ort im Pfarreiblatt nicht genauer genannt), Rüttenen",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier Rüttenen (Ort im Pfarreiblatt nicht genauer genannt) Rüttenen"
+},
+{
+"document_region": "SO",
+"region": "Dulliken",
+"parish": "Dulliken",
+"place": "Alterszentrum Brüggli",
+"map_location": "Alterszentrum Brüggli, Dulliken",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Evangelisch-reformierter Gottesdienst Alterszentrum Brüggli Dulliken"
+},
+{
+"document_region": "SO",
+"region": "Derendingen",
+"parish": "Derendingen",
+"place": "Zentrum Tharad",
+"map_location": "Zentrum Tharad, Derendingen",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier Zentrum Tharad Derendingen"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Altersheim Ruttigen",
+"map_location": "Altersheim Ruttigen, Olten",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Gottesdienst Altersheim Ruttigen Olten röm.-kath"
+},
+{
+"document_region": "SO",
+"region": "Trimbach",
+"parish": "Trimbach",
+"place": "Ref. Johannessaal",
+"map_location": "Ref. Johannessaal, Trimbach",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Zyt ha fürenand - ässe mitenand Ref. Johannessaal Trimbach"
+},
+{
+"document_region": "SO",
+"region": "Lommiswil",
+"parish": "Lommiswil",
+"place": "Pfarreiheim Lommiswil",
+"map_location": "Pfarreiheim Lommiswil, Lommiswil",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Mittagstreff Pfarreiheim Lommiswil Lommiswil Herzliche Einladung zum Mittagstreff mit Suppe und Wienerli. Anmeldung bis am 4. Januar, Vormittag, an Susanne Hohl, 078 609 55 08."
+},
+{
+"document_region": "SO",
+"region": "Oensingen",
+"parish": "Oensingen",
+"place": "Alterszentrum Roggenpark",
+"map_location": "Alterszentrum Roggenpark, Oensingen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Alterszentrum Roggenpark Oensingen"
+},
+{
+"document_region": "SO",
+"region": "Gretzenbach",
+"parish": "Gretzenbach",
+"place": "Kirche St. Peter und Paul",
+"map_location": "Kirche St. Peter und Paul, Gretzenbach",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Gebetsgruppe Kirche St. Peter und Paul Gretzenbach"
+},
+{
+"document_region": "SO",
+"region": "Aedermannsdorf",
+"parish": "Aedermannsdorf",
+"place": "Kirche Aedermannsdorf",
+"map_location": "Kirche Aedermannsdorf, Aedermannsdorf",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranzgebet Kirche Aedermannsdorf Aedermannsdorf"
+},
+{
+"document_region": "SO",
+"region": "Biberist",
+"parish": "Biberist",
+"place": "Kirche St. Marien",
+"map_location": "Kirche St. Marien, Biberist",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier mit Kommunion Kirche St. Marien Biberist"
+},
+{
+"document_region": "SO",
+"region": "Horriwil",
+"parish": "Horriwil",
+"place": "Kapelle Horriwil",
+"map_location": "Kapelle Horriwil, Horriwil",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kapelle Horriwil Horriwil"
+},
+{
+"document_region": "SO",
+"region": "Kappel (SO)",
+"parish": "Kappel",
+"place": "Kirche St. Barbara",
+"map_location": "Kirche St. Barbara, Kappel",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesdienst mit Diakon Waldemar Cupa Kirche St. Barbara Kappel anschliessend Mittwochskaffee"
+},
+{
+"document_region": "SO",
+"region": "Niederbuchsiten",
+"parish": "Niederbuchsiten",
+"place": "Kirche St. Nikolaus",
+"map_location": "Kirche St. Nikolaus, Niederbuchsiten",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Nikolaus Niederbuchsiten Gottesdienstleitung: Stefan Jäggi. Anschliessend: Monats-Kaffee."
+},
+{
+"document_region": "SO",
+"region": "Dulliken",
+"parish": "Dulliken",
+"place": "Kirche St. Wendelin",
+"map_location": "Kirche St. Wendelin, Dulliken",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier mit Jobin John Kirche St. Wendelin Dulliken"
+},
+{
+"document_region": "SO",
+"region": "Wangen bei Olten",
+"parish": "Wangen",
+"place": "Alterszentrum Marienheim",
+"map_location": "Alterszentrum Marienheim, Wangen",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Gottesdienst mit Karin Felder Alterszentrum Marienheim Wangen"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Altersheim St. Martin",
+"map_location": "Altersheim St. Martin, Olten",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Gottesdienst Altersheim St. Martin Olten ev.-ref"
+},
+{
+"document_region": "SO",
+"region": "Zuchwil",
+"parish": "Zuchwil",
+"place": "Alterszentrum Blumenfeld",
+"map_location": "Alterszentrum Blumenfeld, Zuchwil",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Alterszentrum Blumenfeld Zuchwil"
+},
+{
+"document_region": "SO",
+"region": "Hägendorf",
+"parish": "Hägendorf",
+"place": "Seniorenzentrum Untergäu",
+"map_location": "Seniorenzentrum Untergäu, Hägendorf",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesdienst mit Diakon Waldemar Cupa Seniorenzentrum Untergäu Hägendorf"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Restaurant Kolping",
+"map_location": "Restaurant Kolping, Olten",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Mittagstisch für alleinstehende Personen Restaurant Kolping Olten"
+},
+{
+"document_region": "SO",
+"region": "Laupersdorf",
+"parish": "Laupersdorf",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Laupersdorf",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Segnung und Aussendung der Sternsinger Kirche St. Martin Laupersdorf"
+},
+{
+"document_region": "SO",
+"region": "Langendorf",
+"parish": "Langendorf",
+"place": "Christuskirche (Ökumenisches Kirchenzentrum)",
+"map_location": "Christuskirche (Ökumenisches Kirchenzentrum), Langendorf",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Gebetsgruppe Christuskirche (Ökumenisches Kirchenzentrum) Langendorf"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "Restaurant Pfefferkorn",
+"map_location": "Restaurant Pfefferkorn, Solothurn",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Dreikönigsfeier Restaurant Pfefferkorn Solothurn"
+},
+{
+"document_region": "SO",
+"region": "Bellach",
+"parish": "Bellach",
+"place": "Seniorenzentrum Leuenmatt",
+"map_location": "Seniorenzentrum Leuenmatt, Bellach",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Gottesdienst Seniorenzentrum Leuenmatt Bellach"
+},
+{
+"document_region": "SO",
+"region": "Kestenholz",
+"parish": "Kestenholz",
+"place": "Pfarrkirche Kestenholz",
+"map_location": "Pfarrkirche Kestenholz, Kestenholz",
+"category": "Kinder / Jugend / Familie",
+"raw_text": "Die Sternsinger/-innen besuchen die Häuser Pfarrkirche Kestenholz Kestenholz"
+},
+{
+"document_region": "SO",
+"region": "Deitingen",
+"parish": "Deitingen",
+"place": "Kirche Maria Himmelfahrt",
+"map_location": "Kirche Maria Himmelfahrt, Deitingen",
+"category": "Kinder / Jugend / Familie",
+"raw_text": "Krippenfeier mit Aussendung der Sternsinger:innen Kirche Maria Himmelfahrt Deitingen Familien und alle Interessierten sind herzlich zur Feier der gemeinsamen Aussendung der Sternsingerkinder eingeladen. Im Anschluss sind unsere Sternsinger:innen unterwegs, um als Könige angezogen den Haussegen zu bringen. Gerne nehmen sie eine Spende entgegen, die dieses Jahr je zur Hälfte für die Missio-Sternsingeraktion «Gutes Essen, starke Kinder» und für das Kinderspital in Bethlehem bestimmt ist. Nach der Aussendung treffen sich alle um 19 Uhr wieder bei der Kirche, dort werden die Kinder nochmals singen. Zum Abschluss sind alle herzlich zu Punsch und Dreikönigskuchen eingeladen."
+},
+{
+"document_region": "SO",
+"region": "Flumenthal",
+"parish": "Flumenthal",
+"place": "Kirche Flumenthal",
+"map_location": "Kirche Flumenthal, Flumenthal",
+"category": "Kinder / Jugend / Familie",
+"raw_text": "Aussendung Kirche Flumenthal Flumenthal Sternsingen Flumenthal · Mit Rita Meer, Monika Rüegg und Roy Jelahu und der Bläsergruppe der MG Flumenthal."
+},
+{
+"document_region": "SO",
+"region": "Hubersdorf",
+"parish": "Hubersdorf",
+"place": "Kapelle Hubersdorf",
+"map_location": "Kapelle Hubersdorf, Hubersdorf",
+"category": "Kinder / Jugend / Familie",
+"raw_text": "Aussendung der Sternsinger Kapelle Hubersdorf Hubersdorf Gestaltung in Flumenthal: Roy Jelahu, Rita Meer-Stieger; Monika Rüegg und eine Bläsergruppe. Gestaltung in Hubersdorf: Thomas Glur-Schüpfer; Verena Wyss und eine Bläsergruppe. Kollekte: Sternsinger."
+},
+{
+"document_region": "SO",
+"region": "Laupersdorf",
+"parish": "Laupersdorf",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Laupersdorf",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranzgebet Kirche St. Martin Laupersdorf"
+},
+{
+"document_region": "SO",
+"region": "Matzendorf",
+"parish": "Matzendorf",
+"place": "Kapelle St. Antonius",
+"map_location": "Kapelle St. Antonius, Matzendorf",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranzgebet Kapelle St. Antonius Matzendorf"
+},
+{
+"document_region": "SO",
+"region": "Erlinsbach (SO)",
+"parish": "Erlinsbach",
+"place": "Pfarrkirche St. Nikolaus",
+"map_location": "Pfarrkirche St. Nikolaus, Erlinsbach",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz Pfarrkirche St. Nikolaus Erlinsbach"
+},
+{
+"document_region": "SO",
+"region": "Lostorf",
+"parish": "Lostorf",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Lostorf",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Friedensgebet Kirche St. Martin Lostorf"
+},
+{
+"document_region": "SO",
+"region": "Balsthal",
+"parish": "Balsthal",
+"place": "Pfarreiheim Balsthal",
+"map_location": "Pfarreiheim Balsthal, Balsthal",
+"category": "Taufe / Erstkommunion / Firmung",
+"raw_text": "Erstkommunion – Elternabend Pfarreiheim Balsthal Balsthal Die Eltern der Erstkommunionkinder sind zu einem weiteren Elternabend eingeladen. Am ersten Elternabend haben wir uns mit dem Thema «Ich bin da» vertraut gemacht. Am zweiten Elternabend werden wir uns insbesondere mit dem Sakrament der Taufe auseinandersetzen, dies im Hinblick auf die Tauferinnerungsfeier, die wir (Eltern und Kinder) am Sonntag, 17. Januar, im Gottesdienst um"
+},
+{
+"document_region": "SO",
+"region": "Grenchen",
+"parish": "Grenchen",
+"place": "Taufkapelle",
+"map_location": "Taufkapelle, Grenchen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier mit Wieslaw Reglinski Taufkapelle Grenchen Mit Kaffee im Anschluss."
+},
+{
+"document_region": "SO",
+"region": "Selzach",
+"parish": "Selzach",
+"place": "Kirche Maria Himmelfahrt",
+"map_location": "Kirche Maria Himmelfahrt, Selzach",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Laudes – Morgenlob Kirche Maria Himmelfahrt Selzach"
+},
+{
+"document_region": "SO",
+"region": "Hägendorf",
+"parish": "Hägendorf",
+"place": "Kirche St. Gervasius und Protasius",
+"map_location": "Kirche St. Gervasius und Protasius, Hägendorf",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesdienst mit Diakon Waldemar Cupa Kirche St. Gervasius und Protasius Hägendorf"
+},
+{
+"document_region": "SO",
+"region": "Zuchwil",
+"parish": "Zuchwil",
+"place": "Pfarramt im Birchihof",
+"map_location": "Pfarramt im Birchihof, Zuchwil",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Pfarramts-Kafi Pfarramt im Birchihof Zuchwil"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Altersheim Weingarten",
+"map_location": "Altersheim Weingarten, Olten",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Gottesdienst Altersheim Weingarten Olten ev.-ref"
+},
+{
+"document_region": "SO",
+"region": "Günsberg",
+"parish": "Günsberg",
+"place": "Restaurant Hirschen",
+"map_location": "Restaurant Hirschen, Günsberg",
+"category": "Senioren / Treffpunkt",
+"raw_text": "«Zäme Zmittag ässe» für Seniorinnen und Senioren aus Günsberg und Balm Restaurant Hirschen Günsberg Anmeldung: Direkt beim Restaurant, 032 652 13 18, bis 6. Januar. Kosten: Fr. 9.– plus Getränke. Teilnahmeberechtigt sind alle ab Jahrgang 1962 und älter. Für Fragen wenden Sie sich an: Eveline Sterki, 032 637 29 59 oder 079 510 04 13. Seniorenkommission Günsberg, Eveline Sterki"
+},
+{
+"document_region": "SO",
+"region": "Derendingen",
+"parish": "Derendingen",
+"place": "Pfarreiheim Widlimatt",
+"map_location": "Pfarreiheim Widlimatt, Derendingen",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Frauengemeinschaft – Spiel- und Plaudernachmittag Pfarreiheim Widlimatt Derendingen Die Frauengemeinschaft lädt herzlich zu einem gemütlichen Nachmittag ein. Es erwarten Sie Spiel, Jassen, angeregte Gespräche und"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Josefsaal Kirche St. Martin",
+"map_location": "Josefsaal Kirche St. Martin, Olten",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Fyrobe-Träff Josefsaal Kirche St. Martin Olten"
+},
+{
+"document_region": "SO",
+"region": "Mümliswil-Ramiswil",
+"parish": "Mümliswil",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Mümliswil",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Kontemplation Kirche St. Martin Mümliswil"
+},
+{
+"document_region": "SO",
+"region": "Neuendorf",
+"parish": "Neuendorf",
+"place": "Marienkirche",
+"map_location": "Marienkirche, Neuendorf",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranzgebet Marienkirche Neuendorf"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "Alte Spitalkirche Hl. Geist",
+"map_location": "Alte Spitalkirche Hl. Geist, Solothurn",
+"category": "Eucharistiefeier",
+"raw_text": "Hl. Messe in italienischer Sprache Alte Spitalkirche Hl. Geist Solothurn Anschliessend Anbetung."
+},
+{
+"document_region": "SO",
+"region": "Erlinsbach (SO)",
+"parish": "Erlinsbach",
+"place": "Laurenzenkapelle",
+"map_location": "Laurenzenkapelle, Erlinsbach",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Laurenzenkapelle Erlinsbach Father Bernard · anschliessend Verteilung Segnungskleber und Dreikönigskuchen"
+},
+{
+"document_region": "SO",
+"region": "Obergösgen",
+"parish": "Obergösgen",
+"place": "Kirche Maria Königin",
+"map_location": "Kirche Maria Königin, Obergösgen",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz Kirche Maria Königin Obergösgen wir beten für den Frieden"
+},
+{
+"document_region": "SO",
+"region": "Balsthal",
+"parish": "Balsthal",
+"place": "Altersheim Inseli",
+"map_location": "Altersheim Inseli, Balsthal",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Kommunionfeier Altersheim Inseli Balsthal"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Seniorenresidenz Bornblick",
+"map_location": "Seniorenresidenz Bornblick, Olten",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Gottesdienst Seniorenresidenz Bornblick Olten röm.-kath"
+},
+{
+"document_region": "SO",
+"region": "Schönenwerd",
+"parish": "Schönenwerd",
+"place": "Haus im Park",
+"map_location": "Haus im Park, Schönenwerd",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wort-Gottes-Feier mit Trudy Wey Haus im Park Schönenwerd"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Altersheim Stadtpark",
+"map_location": "Altersheim Stadtpark, Olten",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Gottesdienst Altersheim Stadtpark Olten christkath"
+},
+{
+"document_region": "SO",
+"region": "Erlinsbach (SO)",
+"parish": "Erlinsbach",
+"place": "Alterszentrum Mühlefeld",
+"map_location": "Alterszentrum Mühlefeld, Erlinsbach",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wort- und Kommunionfeier Alterszentrum Mühlefeld Erlinsbach Anna-Marie Fürst"
+},
+{
+"document_region": "SO",
+"region": "Bettlach",
+"parish": "Bettlach",
+"place": "Alterszentrum Baumgarten",
+"map_location": "Alterszentrum Baumgarten, Bettlach",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Gottesdienst Alterszentrum Baumgarten Bettlach"
+},
+{
+"document_region": "SO",
+"region": "Lüsslingen-Nennigkofen",
+"parish": "Lüsslingen-Nennigkofen",
+"place": "Kirche Lüsslingen-Nennigkofen",
+"map_location": "Kirche Lüsslingen-Nennigkofen, Lüsslingen-Nennigkofen",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Römisch-katholischer Gottesdienst Kirche Lüsslingen-Nennigkofen Lüsslingen-Nennigkofen"
+},
+{
+"document_region": "SO",
+"region": "Däniken",
+"parish": "Däniken",
+"place": "Kirche St. Josef",
+"map_location": "Kirche St. Josef, Däniken",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Anbetung mit anschliessendem Kirche St. Josef Däniken Rosenkranz"
+},
+{
+"document_region": "SO",
+"region": "Riedholz",
+"parish": "Riedholz",
+"place": "Martinskirche Riedholz",
+"map_location": "Martinskirche Riedholz, Riedholz",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Friedensandacht Martinskirche Riedholz Riedholz"
+},
+{
+"document_region": "SO",
+"region": "Gerlafingen",
+"parish": "Gerlafingen",
+"place": "Kirche Bruder Klaus",
+"map_location": "Kirche Bruder Klaus, Gerlafingen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier in ital. Sprache Kirche Bruder Klaus Gerlafingen"
+},
+{
+"document_region": "SO",
+"region": "Trimbach",
+"parish": "Trimbach",
+"place": "Mauritiusstube",
+"map_location": "Mauritiusstube, Trimbach",
+"category": "Kinder / Jugend / Familie",
+"raw_text": "Ministrantenanlass Trimbach Mauritiusstube Trimbach"
+},
+{
+"document_region": "SO",
+"region": "Kriegstetten",
+"parish": "Kriegstetten",
+"place": "Kirche St. Mauritius",
+"map_location": "Kirche St. Mauritius, Kriegstetten",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Mauritius Kriegstetten Jahrzeit: Späti-Schnyder Eduard und Marie, KRI; Spielmann-Schläfli Elisabeth, RE; Frei-Rüegg Otto und Dora, HO; Schwaller-Ochsenbein Stefan, RE; Schwaller-Guldimann Hans und Anna, RE."
+},
+{
+"document_region": "SO",
+"region": "Lostorf",
+"parish": "Lostorf",
+"place": "Sigristenhaus",
+"map_location": "Sigristenhaus, Lostorf",
+"category": "Bildung / Versammlung / Pfarreianlass",
+"raw_text": "offene ökumenische Gesprächsgruppe zum Thema „Warum wurde ich geboren und wozu?“ Sigristenhaus Lostorf"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Kapuzinerkirche",
+"map_location": "Kapuzinerkirche, Olten",
+"category": "Eucharistiefeier",
+"raw_text": "Holy Mass (englisch/deutsch) Kapuzinerkirche Olten"
+},
+{
+"document_region": "SO",
+"region": "Metzerlen-Mariastein",
+"parish": "Mariastein",
+"place": "Klosterkirche Mariastein",
+"map_location": "Klosterkirche Mariastein, Mariastein",
+"category": "Bildung / Versammlung / Pfarreianlass",
+"raw_text": "Führung durch Kirche und Kreuzgang des Klosters Mariastein. Ohne Anmeldung. Die Klosterkirche Mariastein Mariastein Treffpunkt · Führung ist gratis · für eine kleine Spende sind wir dankbar · vordere Bänke"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "St.-Ursen-Kathedrale",
+"map_location": "St.-Ursen-Kathedrale, Solothurn",
+"category": "Beichte / Versöhnung",
+"raw_text": "Beichte St.-Ursen-Kathedrale Solothurn Pfarrer Thomas Ruckstuhl."
+},
+{
+"document_region": "SO",
+"region": "Zuchwil",
+"parish": "Zuchwil",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Zuchwil",
+"category": "Konzert / Musik",
+"raw_text": "Konzert mit dem Gospelchor Biberist-Gerlafingen Kirche St. Martin Zuchwil"
+},
+{
+"document_region": "SO",
+"region": "Boningen",
+"parish": "Boningen",
+"place": "Kapelle Bruder Klaus",
+"map_location": "Kapelle Bruder Klaus, Boningen",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesdienst mit Diakon Waldemar Cupa Kapelle Bruder Klaus Boningen"
+},
+{
+"document_region": "SO",
+"region": "Grenchen",
+"parish": "Grenchen",
+"place": "Kirche St. Eusebius",
+"map_location": "Kirche St. Eusebius, Grenchen",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Gottesdienst auf Italienisch Kirche St. Eusebius Grenchen"
+},
+{
+"document_region": "SO",
+"region": "Härkingen",
+"parish": "Härkingen",
+"place": "Kirche Härkingen",
+"map_location": "Kirche Härkingen, Härkingen",
+"category": "Taufe / Erstkommunion / Firmung",
+"raw_text": "Taufbekenntnis Kirche Härkingen Härkingen Kollekte: Sternsinger."
+},
+{
+"document_region": "SO",
+"region": "Trimbach",
+"parish": "Trimbach",
+"place": "Kirche St. Mauritius",
+"map_location": "Kirche St. Mauritius, Trimbach",
+"category": "Taufe / Erstkommunion / Firmung",
+"raw_text": "Taufe des Herrn Kirche St. Mauritius Trimbach Kommunionfeier Andrea Allemann"
+},
+{
+"document_region": "SO",
+"region": "Hubersdorf",
+"parish": "Hubersdorf",
+"place": "Kapelle Hubersdorf",
+"map_location": "Kapelle Hubersdorf, Hubersdorf",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier Kapelle Hubersdorf Hubersdorf Predigt und Liturgie: Stefan Keiser. Kollekte: Unterhalt und Betrieb der Kapelle Hubersdorf."
+},
+{
+"document_region": "SO",
+"region": "Luterbach",
+"parish": "Luterbach",
+"place": "Kirche St. Josef",
+"map_location": "Kirche St. Josef, Luterbach",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier mit Rosa Tirler Kirche St. Josef Luterbach Jahrzeit: Margrit und Fritz Balmer-Jud; Gerold Balmer-Kölliker. TAUFE DES HERRN"
+},
+{
+"document_region": "SO",
+"region": "Wisen (SO)",
+"parish": "Wisen",
+"place": "Kirche St. Josef",
+"map_location": "Kirche St. Josef, Wisen",
+"category": "Taufe / Erstkommunion / Firmung",
+"raw_text": "Taufe des Herrn Kirche St. Josef Wisen Kommunionfeier Andrea Allemann"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Olten",
+"category": "Taufe / Erstkommunion / Firmung",
+"raw_text": "Taufe des Herrn Kirche St. Martin Olten Eucharistiefeier der eritreischen Gemeinschaft"
+},
+{
+"document_region": "SO",
+"region": "Rickenbach (SO)",
+"parish": "Rickenbach",
+"place": "Kirche St. Laurentius",
+"map_location": "Kirche St. Laurentius, Rickenbach",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesdienst mit Diakon Waldemar Cupa Kirche St. Laurentius Rickenbach"
+},
+{
+"document_region": "SO",
+"region": "Mümliswil-Ramiswil",
+"parish": "Ramiswil",
+"place": "Kirche St. Urs und Viktor",
+"map_location": "Kirche St. Urs und Viktor, Ramiswil",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Kommunionfeier Kirche St. Urs und Viktor Ramiswil Kollekte: SOFO Solidaritätsfonds für Mutter und Kind."
+},
+{
+"document_region": "SO",
+"region": "Bellach",
+"parish": "Bellach",
+"place": "Dreifaltigkeitskirche",
+"map_location": "Dreifaltigkeitskirche, Bellach",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Dreifaltigkeitskirche Bellach Mit Tauferinnerung der Erstkommunionkinder Jahrzeit: Elisabeth Minder-Kamber."
+},
+{
+"document_region": "SO",
+"region": "Bettlach",
+"parish": "Bettlach",
+"place": "Kirche St. Klemenz",
+"map_location": "Kirche St. Klemenz, Bettlach",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier mit Thomas Wehrli Kirche St. Klemenz Bettlach Minis: Shanaya, Ayleen, Joshua. Jahrzeit: Martha Lehmann-Müller."
+},
+{
+"document_region": "SO",
+"region": "Subingen",
+"parish": "Subingen",
+"place": "Kirche St. Urs und Viktor",
+"map_location": "Kirche St. Urs und Viktor, Subingen",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier mit Rosa Tirler Kirche St. Urs und Viktor Subingen"
+},
+{
+"document_region": "SO",
+"region": "Biberist",
+"parish": "Biberist",
+"place": "Kirche St. Marien",
+"map_location": "Kirche St. Marien, Biberist",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier mit Sternsingern Kirche St. Marien Biberist Mitwirkung Musicambio. Jahrzeit: Maria und Oskar Zumstein-Diethelm."
+},
+{
+"document_region": "SO",
+"region": "Walterswil (SO)",
+"parish": "Walterswil",
+"place": "Kirche St. Josef",
+"map_location": "Kirche St. Josef, Walterswil",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Dreikönigsgottesdienst mit Andrea Kirche St. Josef Walterswil Moser · Käthy Hürzeler · Drittklässlern und Minis"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Kirche St. Marien",
+"map_location": "Kirche St. Marien, Olten",
+"category": "Taufe / Erstkommunion / Firmung",
+"raw_text": "Taufe des Herrn Kirche St. Marien Olten Familien-Rosenkranzgebet"
+},
+{
+"document_region": "SO",
+"region": "Balsthal",
+"parish": "Balsthal",
+"place": "Pfarrkirche St. Marien",
+"map_location": "Pfarrkirche St. Marien, Balsthal",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Kommunionfeier Pfarrkirche St. Marien Balsthal Kollekte: SOFO Solidaritätsfonds für Mutter und Kind."
+},
+{
+"document_region": "SO",
+"region": "Gretzenbach",
+"parish": "Gretzenbach",
+"place": "Kirche St. Peter und Paul",
+"map_location": "Kirche St. Peter und Paul, Gretzenbach",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier mit Jobin John und Michael Kontzen sowie dem jungen Kirche St. Peter und Paul Gretzenbach Gesangstrio Le tre voci di luce · Aufkleber für den Haussegen"
+},
+{
+"document_region": "SO",
+"region": "Erlinsbach (SO)",
+"parish": "Erlinsbach",
+"place": "Pfarrkirche St. Nikolaus",
+"map_location": "Pfarrkirche St. Nikolaus, Erlinsbach",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Nach den Gottesdiensten am Freitag und Sonntag haben Sie die Möglichkeit Pfarrkirche St. Nikolaus Erlinsbach kleine Anleitungen für eine Haussegnung sowie Kleber mit dem traditionellen Segensspruch (20*C+M+B+27 Christus · Mansionem Benedicat) am Ausgang der Kirche zu erhalten. Zusätzlich laden wir Sie herzlich dazu ein · nach diesen Gottesdiensten ein Stück vom beliebten Dreikönigskuchen zu geniessen - am Sonntag verbunden mit dem Kirchenkaffee. Wer weiss - vielleicht finden Sie die Königsfigur und werden zur Königin oder zum König gekrönt? · Kommen Sie vorbei · nehmen Sie den Segen und ein · Stück Freude mit nach Hause - wir freuen uns auf · Ihre Teilnahme!"
+},
+{
+"document_region": "BL",
+"region": "Langenbruck",
+"parish": "Langenbruck",
+"place": "Kath. Kirche Langenbruck",
+"map_location": "Kath. Kirche Langenbruck, Langenbruck",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kath. Kirche Langenbruck Langenbruck Gedächtnis: Casimir Wyser. Kollekte: SOFO Solidaritätsfonds für Mutter und Kind."
+},
+{
+"document_region": "SO",
+"region": "Niedergösgen",
+"parish": "Niedergösgen",
+"place": "Schlosskirche St. Antonius",
+"map_location": "Schlosskirche St. Antonius, Niedergösgen",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wort- und Kommunionfeier Schlosskirche St. Antonius Niedergösgen Siegfried Falkner · Verteilung der Segenskleber"
+},
+{
+"document_region": "SO",
+"region": "Zuchwil",
+"parish": "Zuchwil",
+"place": "Pfarreisaal Zuchwil",
+"map_location": "Pfarreisaal Zuchwil, Zuchwil",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Frauengemeinschaft – Jassen Pfarreisaal Zuchwil Zuchwil"
+},
+{
+"document_region": "SO",
+"region": "Balsthal",
+"parish": "Balsthal",
+"place": "Raum der Stille",
+"map_location": "Raum der Stille, Balsthal",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Weg zur Kontemplation Raum der Stille Balsthal"
+},
+{
+"document_region": "SO",
+"region": "Lüsslingen-Nennigkofen",
+"parish": "Lüsslingen-Nennigkofen",
+"place": "Kirche Lüsslingen-Nennigkofen",
+"map_location": "Kirche Lüsslingen-Nennigkofen, Lüsslingen-Nennigkofen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche Lüsslingen-Nennigkofen Lüsslingen-Nennigkofen"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "Kirche St. Josef",
+"map_location": "Kirche St. Josef, Solothurn",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Josef Solothurn Wir beten besonders für den Frieden in der Welt"
+},
+{
+"document_region": "SO",
+"region": "Wolfwil",
+"parish": "Wolfwil",
+"place": "Kirche Mariä Himmelfahrt",
+"map_location": "Kirche Mariä Himmelfahrt, Wolfwil",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Schülergottesdienst Kirche Mariä Himmelfahrt Wolfwil"
+},
+{
+"document_region": "SO",
+"region": "Grenchen",
+"parish": "Grenchen",
+"place": "Taufkapelle",
+"map_location": "Taufkapelle, Grenchen",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wotgottesfeier mit Thomas Wehrli Taufkapelle Grenchen"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Altersheim Usego-Park",
+"map_location": "Altersheim Usego-Park, Olten",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Gottesdienst Altersheim Usego-Park Olten röm.-kath"
+},
+{
+"document_region": "SO",
+"region": "Erlinsbach (SO)",
+"parish": "Erlinsbach",
+"place": "Restaurant Freihof",
+"map_location": "Restaurant Freihof, Erlinsbach",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Mittagstisch Restaurant Freihof Erlinsbach Kontakt · Käthy Schüttel · Tel. 079 784 30 76"
+},
+{
+"document_region": "SO",
+"region": "Balsthal",
+"parish": "Balsthal",
+"place": "Pfarreiheim Balsthal",
+"map_location": "Pfarreiheim Balsthal, Balsthal",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Jass- und Spielnachmittag für alle Pfarreiheim Balsthal Balsthal Seniorinnen und Senioren · Wir freuen uns auf euch alle! · Vorbereitungsteam"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Kapuzinerkirche",
+"map_location": "Kapuzinerkirche, Olten",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz der FGO Kapuzinerkirche Olten"
+},
+{
+"document_region": "SO",
+"region": "Schönenwerd",
+"parish": "Schönenwerd",
+"place": "Kirche Maria Himmelfahrt",
+"map_location": "Kirche Maria Himmelfahrt, Schönenwerd",
+"category": "Bildung / Versammlung / Pfarreianlass",
+"raw_text": "Pfarreiratssitzung im Obergeschoss Kirche Maria Himmelfahrt Schönenwerd"
+},
+{
+"document_region": "SO",
+"region": "Härkingen",
+"parish": "Härkingen",
+"place": "Kirche Härkingen",
+"map_location": "Kirche Härkingen, Härkingen",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Kommunionfeier Kirche Härkingen Härkingen"
+},
+{
+"document_region": "SO",
+"region": "Kestenholz",
+"parish": "Kestenholz",
+"place": "St.-Peters-Kapelle",
+"map_location": "St.-Peters-Kapelle, Kestenholz",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "KAB-Andacht bei Kerzenlicht St.-Peters-Kapelle Kestenholz"
+},
+{
+"document_region": "SO",
+"region": "Kriegstetten",
+"parish": "Kriegstetten",
+"place": "Pfarreizentrum Kriegstetten",
+"map_location": "Pfarreizentrum Kriegstetten, Kriegstetten",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Frauengemeinschaft – Wasserämter Frouezmorge Pfarreizentrum Kriegstetten Kriegstetten Geschichten aus aller Welt mit Doris Schwaller. Kosten: Fr. 15.–. Anmeldung bis am 3. Januar: Gisela Zürcher, 079 668 22 57, gisela.zuercher@bluewin.ch."
+},
+{
+"document_region": "SO",
+"region": "Egerkingen",
+"parish": "Egerkingen",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Egerkingen",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Kommunionfeier Kirche St. Martin Egerkingen"
+},
+{
+"document_region": "SO",
+"region": "Matzendorf",
+"parish": "Matzendorf",
+"place": "Pfarreiheim Matzendorf",
+"map_location": "Pfarreiheim Matzendorf, Matzendorf",
+"category": "Kinder / Jugend / Familie",
+"raw_text": "Mittwoch im Monat. Auch Kinder sind willkommen Pfarreiheim Matzendorf Matzendorf Der gemütliche und ungezwungene Matzendörfer Treffpunkt für Jung und Alt · Wir treffen uns jeden zweiten · eine Spielecke ist vorhanden. www.frauengemeinschaft-matzendorf.ch"
+},
+{
+"document_region": "BE",
+"region": "Attiswil",
+"parish": "Attiswil",
+"place": "Restaurant Rebstock",
+"map_location": "Restaurant Rebstock, Attiswil",
+"category": "Bildung / Versammlung / Pfarreianlass",
+"raw_text": "Generationentreff Attiswil Restaurant Rebstock Attiswil"
+},
+{
+"document_region": "SO",
+"region": "Lostorf",
+"parish": "Lostorf",
+"place": "Sigristenhaus",
+"map_location": "Sigristenhaus, Lostorf",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Spiel- und Jassnachmittag für Alle Sigristenhaus Lostorf Die Frauengemeinschaft lädt herzlich zu einem gemütlichen Nachmittag ein. Beim Jassen, Spielen oder Plaudern möchten wir das Zusammensein geniessen. Für Kuchen und Kaffee ist auch gesorgt. Wir freuen uns auf viele Teilnehmerinnen und Teilnehmer. Der Vorstand Frauengemeinschaft Pfarreileitung: Andrea-Maria Inauen Herzlichen Dank Sagen wir all denjenigen Personen, die in den letzten Wochen viel beigetragen haben, damit wir schöne Weihnachten feiern konnten. Der Dank geht an Nicole Bärtschi, Christina Wermuth, Rahel Schnydrig und Daniel Schaller, die wieder mit viel Liebe die Krippenlandschaft gestaltet haben. Ebenso danken wir unseren beiden Sakristaninnen Monika Kukuk und Monika Renggli für alle ihre Dienste. Unser Dank geht an die Männer, die den grossen Christbaum aufgestellt und mit Lichterketten geschmückt haben, an alle Kinder und Erwachsenen, die beim Krippenspiel mitgewirkt haben und an alle Minis, Lektorinnen, Musiker/ innen und Zelebrant/innen, die für uns besinnliche Gottesdienste ermöglich haben. Die Krippenlandschaft kann weiterhin besucht werden."
+},
+{
+"document_region": "SO",
+"region": "Zuchwil",
+"parish": "Zuchwil",
+"place": "Pfarreisaal Zuchwil",
+"map_location": "Pfarreisaal Zuchwil, Zuchwil",
+"category": "Kinder / Jugend / Familie",
+"raw_text": "Chrabbel- und Chinder-Treff Pfarreisaal Zuchwil Zuchwil"
+},
+{
+"document_region": "SO",
+"region": "Trimbach",
+"parish": "Trimbach",
+"place": "Kirche St. Mauritius",
+"map_location": "Kirche St. Mauritius, Trimbach",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Stille Anbetung Kirche St. Mauritius Trimbach"
+},
+{
+"document_region": "SO",
+"region": "Egerkingen",
+"parish": "Egerkingen",
+"place": "Pfarreiheim Egerkingen",
+"map_location": "Pfarreiheim Egerkingen, Egerkingen",
+"category": "Bildung / Versammlung / Pfarreianlass",
+"raw_text": "Sitzung des Kirchgemeinderates Pfarreiheim Egerkingen Egerkingen"
+},
+{
+"document_region": "SO",
+"region": "Grenchen",
+"parish": "Grenchen",
+"place": "Taufkapelle",
+"map_location": "Taufkapelle, Grenchen",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Gottesdienst entfällt Taufkapelle Grenchen"
+},
+{
+"document_region": "SO",
+"region": "Hägendorf",
+"parish": "Hägendorf",
+"place": "Kirche St. Gervasius und Protasius",
+"map_location": "Kirche St. Gervasius und Protasius, Hägendorf",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranzgebet Kirche St. Gervasius und Protasius Hägendorf"
+},
+{
+"document_region": "SO",
+"region": "Stüsslingen",
+"parish": "Stüsslingen",
+"place": "Kirche St. Peter und Paul",
+"map_location": "Kirche St. Peter und Paul, Stüsslingen",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wort- und Kommunionfeier Kirche St. Peter und Paul Stüsslingen Liturgiegruppe Anschliessend Kaffeehöck im Pfarreisäli"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Haus zur Heimat",
+"map_location": "Haus zur Heimat, Olten",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Gottesdienst Haus zur Heimat Olten ev.-ref"
+},
+{
+"document_region": "SO",
+"region": "Biberist",
+"parish": "Biberist",
+"place": "Alters- und Pflegeheim Läbesgarte",
+"map_location": "Alters- und Pflegeheim Läbesgarte, Biberist",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Alters- und Pflegeheim Läbesgarte Biberist"
+},
+{
+"document_region": "SO",
+"region": "Obergösgen",
+"parish": "Obergösgen",
+"place": "Oase",
+"map_location": "Oase, Obergösgen",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Andacht Oase Obergösgen offen für alle · Stefan Wagner"
+},
+{
+"document_region": "SO",
+"region": "Recherswil",
+"parish": "Recherswil",
+"place": "Altersheim Öpfelbaum",
+"map_location": "Altersheim Öpfelbaum, Recherswil",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfreier mit Kommunion Altersheim Öpfelbaum Recherswil"
+},
+{
+"document_region": "SO",
+"region": "Selzach",
+"parish": "Selzach",
+"place": "Ref. Kirche Selzach",
+"map_location": "Ref. Kirche Selzach, Selzach",
+"category": "Kinder / Jugend / Familie",
+"raw_text": "Fiire mit de Chliine Ref. Kirche Selzach Selzach"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "Alterszentrum Wengistein",
+"map_location": "Alterszentrum Wengistein, Solothurn",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier Alterszentrum Wengistein Solothurn"
+},
+{
+"document_region": "SO",
+"region": "Kriegstetten",
+"parish": "Kriegstetten",
+"place": "Kirche St. Mauritius",
+"map_location": "Kirche St. Mauritius, Kriegstetten",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Gebet vor dem Allerheiligsten Kirche St. Mauritius Kriegstetten"
+},
+{
+"document_region": "SO",
+"region": "Winznau",
+"parish": "Winznau",
+"place": "Pfarrsaal Winznau",
+"map_location": "Pfarrsaal Winznau, Winznau",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Kinoabend der FG Winznau Pfarrsaal Winznau Winznau Der Film «Honig im Kopf» erzählt eine ganz besondere Liebe zwischen der 11-jährigen Tilda und ihrem Grossvater Amandus. Unkostenbeitrag Fr. 5.- (für Snacks und Getränke) Wir freuen uns auf viele Besucher:innen (auch Nichtmitglieder sind herzlich willkommen) Anmeldung bis am 12.01.26 bei Regina von Felten: 079 773 58 82 oder regivonfelten@yetnet.ch"
+},
+{
+"document_region": "SO",
+"region": "Egerkingen",
+"parish": "Egerkingen",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Egerkingen",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Lobpreisabend Kirche St. Martin Egerkingen"
+},
+{
+"document_region": "SO",
+"region": "Matzendorf",
+"parish": "Matzendorf",
+"place": "Kapelle St. Antonius",
+"map_location": "Kapelle St. Antonius, Matzendorf",
+"category": "Eucharistiefeier",
+"raw_text": "Frauengottesdienst Kapelle St. Antonius Matzendorf Eucharistiefeier in der Kapelle"
+},
+{
+"document_region": "SO",
+"region": "Oberbuchsiten",
+"parish": "Oberbuchsiten",
+"place": "Marienkirche",
+"map_location": "Marienkirche, Oberbuchsiten",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Kommunionfeier mit anschliessendem Freitagskaffee Marienkirche Oberbuchsiten"
+},
+{
+"document_region": "SO",
+"region": "Lohn-Ammannsegg",
+"parish": "Lohn-Ammannsegg",
+"place": "Alters- und Pflegeheim Bad-Ammannsegg",
+"map_location": "Alters- und Pflegeheim Bad-Ammannsegg, Lohn-Ammannsegg",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Alters- und Pflegeheim Bad-Ammannsegg Lohn-Ammannsegg"
+},
+{
+"document_region": "SO",
+"region": "Balsthal",
+"parish": "Balsthal",
+"place": "Altersheim Inseli",
+"map_location": "Altersheim Inseli, Balsthal",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "reformierter Gottesdienst Altersheim Inseli Balsthal"
+},
+{
+"document_region": "SO",
+"region": "Egerkingen",
+"parish": "Egerkingen",
+"place": "Alterszentrum Sunnepark",
+"map_location": "Alterszentrum Sunnepark, Egerkingen",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Kommunionfeier Alterszentrum Sunnepark Egerkingen"
+},
+{
+"document_region": "SO",
+"region": "Däniken",
+"parish": "Däniken",
+"place": "Kirche St. Josef",
+"map_location": "Kirche St. Josef, Däniken",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz Kirche St. Josef Däniken"
+},
+{
+"document_region": "SO",
+"region": "Oberdorf (SO)",
+"parish": "Oberdorf",
+"place": "Wallfahrtskirche Maria Himmelfahrt",
+"map_location": "Wallfahrtskirche Maria Himmelfahrt, Oberdorf",
+"category": "Beichte / Versöhnung",
+"raw_text": "Sakrament der Versöhnung / Gespräch (Vikar Roy) Wallfahrtskirche Maria Himmelfahrt Oberdorf"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Kirche St. Marien",
+"map_location": "Kirche St. Marien, Olten",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Kommunionfeier Kirche St. Marien Olten Jahrzeit für Heidi Ehrsam-Berchtold Anna Kupper-Heri Josef Wyss"
+},
+{
+"document_region": "SO",
+"region": "Balsthal",
+"parish": "Balsthal",
+"place": "Pfarrkirche St. Marien",
+"map_location": "Pfarrkirche St. Marien, Balsthal",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Wellness für die Seele Pfarrkirche St. Marien Balsthal (beim Josefsaltar, siehe Mitteilungen)"
+},
+{
+"document_region": "SO",
+"region": "Gunzgen",
+"parish": "Gunzgen",
+"place": "Kirche St. Katharina",
+"map_location": "Kirche St. Katharina, Gunzgen",
+"category": "Beichte / Versöhnung",
+"raw_text": "Beichtgelegenheit Kirche St. Katharina Gunzgen"
+},
+{
+"document_region": "SO",
+"region": "Gunzgen",
+"parish": "Gunzgen",
+"place": "Kirche St. Katharina",
+"map_location": "Kirche St. Katharina, Gunzgen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier mit Priester Konrad Mair Kirche St. Katharina Gunzgen Jahrzeit für: Josy Dobmann - Meyer Josua Christen Hermina Grepper - Häfliger"
+},
+{
+"document_region": "SO",
+"region": "Deitingen",
+"parish": "Deitingen",
+"place": "Kirche Maria Himmelfahrt",
+"map_location": "Kirche Maria Himmelfahrt, Deitingen",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier mit Rosa Tirler und dem Kirchenchor Kirche Maria Himmelfahrt Deitingen"
+},
+{
+"document_region": "SO",
+"region": "Lommiswil",
+"parish": "Lommiswil",
+"place": "Kirche St. German",
+"map_location": "Kirche St. German, Lommiswil",
+"category": "Bildung / Versammlung / Pfarreianlass",
+"raw_text": "Kirchenchor – Generalversammlung Kirche St. German Lommiswil Wortgottesfeier in der Kirche · anschliessend Generalversammlung im Restaurant Bahnhof, Deitingen Es freut uns, dieses Jahr ein besonderes Jubiläum feiern zu dürfen: Greti Flury feiert 60 Jahre Kirchenchor Deitingen. Das ist eine unglaubliche Leistung und verdient grosse Anerkennung. Weitere Jubiläen feiern Helene Schreier und Agatha Moser, beide 20 Jahre, Franziska Rohrer, 10 Jahre. Wir gratulieren den Jubilarinnen ganz herzlich und danken für ihr Engagement und die Treue zum Chor. Den Gottesdienst wird der Chor mit den von den Jubilarinnen gewünschten Liedern bereichern."
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Olten",
+"category": "Kinder / Jugend / Familie",
+"raw_text": "Besuch der Familienfeier in der Kirche Kirche St. Martin Olten Zeit: 16.30 bis 19 Uhr · Treffpunkt: Haupteingang Kirche St. Martin · Thema: Wir entdecken die Kirche · Wir freuen uns auf Euch! · Paula Ballester · Monika Boeschenstein · Rita Eng · Anita Meyer (anita.meyer@katholten.ch)"
+},
+{
+"document_region": "SO",
+"region": "Stüsslingen",
+"parish": "Stüsslingen",
+"place": "Kirche St. Peter und Paul",
+"map_location": "Kirche St. Peter und Paul, Stüsslingen",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Agapefeier Kirche St. Peter und Paul Stüsslingen Herzliche Einladung zur Agape-Feier in Stüsslingen Wir feiern Gemeinschaft: Die Erstkommunikanten von Lostorf und Stüsslingen backen Brot. Gross und Klein sind eingeladen dieses Brot gemeinsam zu teilen."
+},
+{
+"document_region": "SO",
+"region": "Aedermannsdorf",
+"parish": "Aedermannsdorf",
+"place": "Kirche Aedermannsdorf",
+"map_location": "Kirche Aedermannsdorf, Aedermannsdorf",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Kommunionfeier Kirche Aedermannsdorf Aedermannsdorf"
+},
+{
+"document_region": "SO",
+"region": "Fulenbach",
+"parish": "Fulenbach",
+"place": "Kirche St. Stephan",
+"map_location": "Kirche St. Stephan, Fulenbach",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Kommunionfeier Kirche St. Stephan Fulenbach Kollekte: SOFO Solidaritätsfonds für Mutter und Kind. Jahrzeit: Theodor und Klara Häfeli-Wyss."
+},
+{
+"document_region": "SO",
+"region": "Aeschi (SO)",
+"parish": "Aeschi",
+"place": "Kirche St. Anna",
+"map_location": "Kirche St. Anna, Aeschi",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier mit Rosa Tirler Kirche St. Anna Aeschi"
+},
+{
+"document_region": "SO",
+"region": "Derendingen",
+"parish": "Derendingen",
+"place": "Kirche Herz-Jesu",
+"map_location": "Kirche Herz-Jesu, Derendingen",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier mit Esther Holzer Kirche Herz-Jesu Derendingen Jahrzeit: Rosa und Jakob Marti-Stampfli; Mina und Johann Scheidegger-Plüss mit Tochter Lina Scheidegger; Anna Stuber."
+},
+{
+"document_region": "SO",
+"region": "Kriegstetten",
+"parish": "Kriegstetten",
+"place": "Kirche St. Mauritius",
+"map_location": "Kirche St. Mauritius, Kriegstetten",
+"category": "Taufe / Erstkommunion / Firmung",
+"raw_text": "Taufgelübde-Erneuerung Kirche St. Mauritius Kriegstetten Mit den Erstkommunionkindern Gerlafingen und Kriegstetten, anschl. Pfarreikaffee im Pfarreizentrum, Organisation Jubla."
+},
+{
+"document_region": "SO",
+"region": "Lohn-Ammannsegg",
+"parish": "Lohn-Ammannsegg",
+"place": "Guthirtkirche",
+"map_location": "Guthirtkirche, Lohn-Ammannsegg",
+"category": "Taufe / Erstkommunion / Firmung",
+"raw_text": "Taufgelübde-Erneuerung Guthirtkirche Lohn-Ammannsegg Mit den Erstkommunionkindern Biberist und Lohn-A. anschl. Apéro im Pfarrsaal."
+},
+{
+"document_region": "SO",
+"region": "Lommiswil",
+"parish": "Lommiswil",
+"place": "Kirche St. German",
+"map_location": "Kirche St. German, Lommiswil",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Ökum. Gottesdienst mit Kanzeltausch Kirche St. German Lommiswil Für die Pfarreien Selzach, Lommiswil und die ref. Kirchgemeinde."
+},
+{
+"document_region": "SO",
+"region": "Wangen bei Olten",
+"parish": "Wangen",
+"place": "Evangelisch-Reformierte Kirche Wangen",
+"map_location": "Evangelisch-Reformierte Kirche Wangen, Wangen",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Ökumenischer Gottesdienst Evangelisch-Reformierte Kirche Wangen Wangen Mittelgäustrasse 19 · 4612 Wangen · Gottesdienstleitung · Melanie Ludwig und Albert Blum-Kolb · Musik: Mathias Sørbø Kollekte: Fenster zum Sonntag Herzlichen Dank!"
+},
+{
+"document_region": "SO",
+"region": "Olten",
+"parish": "Olten",
+"place": "Kirche St. Marien",
+"map_location": "Kirche St. Marien, Olten",
+"category": "Rosenkranz",
+"raw_text": "Familien-Rosenkranzgebet Kirche St. Marien Olten"
+},
+{
+"document_region": "SO",
+"region": "Laupersdorf",
+"parish": "Laupersdorf",
+"place": "Kirche St. Martin",
+"map_location": "Kirche St. Martin, Laupersdorf",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Kommunionfeier Kirche St. Martin Laupersdorf"
+},
+{
+"document_region": "SO",
+"region": "Balsthal",
+"parish": "Balsthal",
+"place": "Pfarrkirche St. Marien",
+"map_location": "Pfarrkirche St. Marien, Balsthal",
+"category": "Taufe / Erstkommunion / Firmung",
+"raw_text": "Tauffeier für Joshua Nelio und Jael Noé Plüss Pfarrkirche St. Marien Balsthal"
+},
+{
+"document_region": "SO",
+"region": "Winznau",
+"parish": "Winznau",
+"place": "Kirche St. Karl Borromäus",
+"map_location": "Kirche St. Karl Borromäus, Winznau",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Carpe Diem Kirche St. Karl Borromäus Winznau"
+},
+{
+"document_region": "SO",
+"region": "Matzendorf",
+"parish": "Matzendorf",
+"place": "Pfarreiheim Matzendorf",
+"map_location": "Pfarreiheim Matzendorf, Matzendorf",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Mir träffe eus Pfarreiheim Matzendorf Matzendorf Liebe jass- und spielbegeisterte Frauen und Männer. Wir treffen uns wieder zu unserem beliebten Jass- und Spielnachmittag. Pünktlich um 13.30 Uhr losen wir die erste Jassrunde aus. Wir jassen den Schieber ohne Wys. Auch Skip-Bo-Spieler/-innen sind herzlich eingeladen."
+},
+{
+"document_region": "SO",
+"region": "Zuchwil",
+"parish": "Zuchwil",
+"place": "Sitzungszimmer Zuchwil",
+"map_location": "Sitzungszimmer Zuchwil, Zuchwil",
+"category": "Bildung / Versammlung / Pfarreianlass",
+"raw_text": "Sitzung Kirchgemeinderat Sitzungszimmer Zuchwil Zuchwil Neu im Lektorenteam"
+},
+{
+"document_region": "SO",
+"region": "Rüttenen",
+"parish": "Rüttenen",
+"place": "Rüttenen (Ort im Pfarreiblatt nicht genauer genannt)",
+"map_location": "Rüttenen (Ort im Pfarreiblatt nicht genauer genannt), Rüttenen",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Rüttenen (Ort im Pfarreiblatt nicht genauer genannt) Rüttenen"
+},
+{
+"document_region": "SO",
+"region": "Subingen",
+"parish": "Subingen",
+"place": "Josefsheim",
+"map_location": "Josefsheim, Subingen",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Ökumenischer Alleinstehenden-Treff Josefsheim Subingen Auch im Neuen Jahr sind jeden dritten Dienstagnachmittag im Monat alle alleinstehenden bzw. alleinlebenden Menschen aus Subingen, Aeschi und den umliegenden Dörfern zum gemütlichen Beisammensein eingeladen – bei Spielen, guten Gesprächen und einem Zvieri. Keine Anmeldung nötig. Gerne auch weitersagen! Kontakt, Rosa Tirler, 079 631 80 86."
+},
+{
+"document_region": "SO",
+"region": "Aedermannsdorf",
+"parish": "Aedermannsdorf",
+"place": "Pfarreisaal Aedermannsdorf",
+"map_location": "Pfarreisaal Aedermannsdorf, Aedermannsdorf",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Ökumenischer Gebetskreis Pfarreisaal Aedermannsdorf Aedermannsdorf"
+},
+{
+"document_region": "SO",
+"region": "Grenchen",
+"parish": "Grenchen",
+"place": "Eusebiushof",
+"map_location": "Eusebiushof, Grenchen",
+"category": "Bildung / Versammlung / Pfarreianlass",
+"raw_text": "Einladung zur Generalversammlung Eusebiushof Grenchen"
+},
+{
+"document_region": "SO",
+"region": "Winznau",
+"parish": "Winznau",
+"place": "Kirche St. Karl Borromäus",
+"map_location": "Kirche St. Karl Borromäus, Winznau",
+"category": "Rosenkranz",
+"raw_text": "Rosenkranz Kirche St. Karl Borromäus Winznau"
+},
+{
+"document_region": "SO",
+"region": "Winznau",
+"parish": "Winznau",
+"place": "Kirche St. Karl Borromäus",
+"map_location": "Kirche St. Karl Borromäus, Winznau",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Kirche St. Karl Borromäus Winznau Father Bernard · 27.12 · 03.01 · 10.01 · 17.01"
+},
+{
+"document_region": "SO",
+"region": "Herbetswil",
+"parish": "Herbetswil",
+"place": "Pfarrhauskeller",
+"map_location": "Pfarrhauskeller, Herbetswil",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Ökumenischer Gebetskreis Pfarrhauskeller Herbetswil"
+},
+{
+"document_region": "SO",
+"region": "Laupersdorf",
+"parish": "Laupersdorf",
+"place": "Jugendraum Laupersdorf",
+"map_location": "Jugendraum Laupersdorf, Laupersdorf",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Spieleabend Jugendraum Laupersdorf Laupersdorf Wir treffen uns im Jugendraum zum Spieleabend. Spiele sind vorhanden. Gerne könnt ihr selbstverständlich auch euer Lieblingsspiel mitnehmen. Während des Abends offerieren wir Getränke. Wir freuen uns auf viele spielbegeisterte Frauen und einen lustigen Abend im Kreise von Gleichgesinnten. Der Vorstand, www.frauengemeinschaft.com"
+},
+{
+"document_region": "SO",
+"region": "Solothurn",
+"parish": "Solothurn",
+"place": "Kirche St. Marien",
+"map_location": "Kirche St. Marien, Solothurn",
+"category": "Konzert / Musik",
+"raw_text": "Musikalische Andacht Abwechslungsreiche Volksmusik mit «Ohalätz» Kirche St. Marien Solothurn Stefan Schwarz, Klarinette, Schwyzerörgeli, Bass. Marcel Jenny, Klarinette, Schwyzerörgeli. Kilian Steiner, Schwyzerörgeli. Rahel Laubscher, Bass, Blockflöte, Ukulele. Eintritt frei, Kollekte"
+},
+{
+"document_region": "SO",
+"region": "Lohn-Ammannsegg",
+"parish": "Lohn-Ammannsegg",
+"place": "Alters- und Pflegeheim Bad-Ammannsegg",
+"map_location": "Alters- und Pflegeheim Bad-Ammannsegg, Lohn-Ammannsegg",
+"category": "Wortgottesfeier / Kommunionfeier",
+"raw_text": "Wortgottesfeier mit Kommunion Alters- und Pflegeheim Bad-Ammannsegg Lohn-Ammannsegg"
+},
+{
+"document_region": "SO",
+"region": "Schönenwerd",
+"parish": "Schönenwerd",
+"place": "Haus im Park",
+"map_location": "Haus im Park, Schönenwerd",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Gottesdienst Haus im Park Schönenwerd Evangelisch-reformierter"
+},
+{
+"document_region": "SO",
+"region": "Erlinsbach (SO)",
+"parish": "Erlinsbach",
+"place": "Alterszentrum Mühlefeld",
+"map_location": "Alterszentrum Mühlefeld, Erlinsbach",
+"category": "Eucharistiefeier",
+"raw_text": "Eucharistiefeier Alterszentrum Mühlefeld Erlinsbach Father Bernard"
+},
+{
+"document_region": "SO",
+"region": "Bettlach",
+"parish": "Bettlach",
+"place": "Pfarreisaal St. Klemenz",
+"map_location": "Pfarreisaal St. Klemenz, Bettlach",
+"category": "Taufe / Erstkommunion / Firmung",
+"raw_text": "3. Klasse / Erstkommunion Pfarreisaal St. Klemenz Bettlach"
+},
+{
+"document_region": "SO",
+"region": "Mümliswil-Ramiswil",
+"parish": "Mümliswil",
+"place": "Martinsheim",
+"map_location": "Martinsheim, Mümliswil",
+"category": "Bildung / Versammlung / Pfarreianlass",
+"raw_text": "Firmweg – 3. Themenabend Martinsheim Mümliswil Die Firmanden treffen sich zum dritten Themenabend im Martinsheim in Mümliswil."
+},
+{
+"document_region": "SO",
+"region": "Luterbach",
+"parish": "Luterbach",
+"place": "Pfarreiheim St. Josef",
+"map_location": "Pfarreiheim St. Josef, Luterbach",
+"category": "Bildung / Versammlung / Pfarreianlass",
+"raw_text": "Abend und danken dem Pfarreirat herzlich für die Organisation des Festes Pfarreiheim St. Josef Luterbach Wir wünschen einen geselligen"
+},
+{
+"document_region": "SO",
+"region": "Welschenrohr-Gänsbrunnen",
+"parish": "Welschenrohr",
+"place": "Reformierte Kirche Welschenrohr",
+"map_location": "Reformierte Kirche Welschenrohr, Welschenrohr",
+"category": "Andacht / Gebet / Anbetung",
+"raw_text": "Ökumenischer Gebetskreis Reformierte Kirche Welschenrohr Welschenrohr Anschliessend Abschluss mit Teilete im Cheminéeraum."
+},
+{
+"document_region": "SO",
+"region": "Grenchen",
+"parish": "Grenchen",
+"place": "Kirche St. Eusebius",
+"map_location": "Kirche St. Eusebius, Grenchen",
+"category": "Konzert / Musik",
+"raw_text": "Adele meets Church Kirche St. Eusebius Grenchen Montags Dienstags"
+},
+{
+"document_region": "SO",
+"region": "Subingen",
+"parish": "Subingen",
+"place": "Kirche St. Urs und Viktor",
+"map_location": "Kirche St. Urs und Viktor, Subingen",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Kirchenchor: Gottesdienst und GV Kirche St. Urs und Viktor Subingen Der Kirchenchor singt im Gottesdienst die 3-stimmige Version der feierliche «Missa brevis in C-Dur» von Charles Gounod. Dieses Werk wurde 1870 ursprünglich für einen 2-stimmigen Chor mit Sologesang komponiert. Später hat der Komponist eine 3-stimmige und eine 4-stimmige Variante geschrieben. Anschliessend an den Gottesdienst treffen sich die Chor-Mitglieder zur jährlichen Versammlung im Josefsheim. Dem Chor wünschen wir eine gute GV und danken allen Sänger:innen, der Dirigentin Marta Mieze und unserem Organist:innen-Team Roman Halter, Elisabeth Borner und Luzia Vogelsang sehr herzlich für wunderbaren Gesang und schöne Musik in unseren Gottesdiensten durch das ganze Jahr. Wer ein gebundenes Buch aufschlägt, blättert meist achtlos über das erste Blatt hinweg. Es ist leer, manchmal marmoriert, fast nie bedruckt. Niemand liest es, niemand vermisst es. Und doch fiele das Buch ohne dieses Blatt auseinander, denn es verbindet die Seiten mit dem Einband. Die Buchbinder haben dafür einen schönen Namen: Vorsatz. Die eine Hälfte ist auf den Buchdeckel geklebt, die andere heisst in der Fachsprache «fliegendes Blatt». Halb festgeklebt, halb fliegend: Treffender lässt sich ein Silvestervorsatz kaum beschreiben. Mein eigener hatte allerdings einen Konstruktionsfehler: Er bestand nur aus der fliegenden Hälfte. An einem Silvester Ende der Neunzigerjahre – die Glocken läuteten, die Raketen zischten – verkündete ich feierlich das Ende meiner Raucherkarriere. Das Ende dauerte zwei Tage, dann flatterte das Blatt davon. Halt fand es erst am 1. August 2001. Ohne Vorwarnung war mein rechter Lungenflügel kollabiert, und plötzlich klebte der Vorsatz an etwas, das nicht mehr verhandelbar war: an meiner Gesundheit. Ausgerechnet ein Flügel, der nicht mehr «flog», hat das fliegende Blatt festgemacht. Das Blatt hält bis heute, seit über 25 Jahren. Das Problem vieler Vorsätze ist nicht, dass sie flattern. Das Problem ist, dass ihnen die zweite Hälfte fehlt. Wer seinen Vorsatz nur an die eigene Begeisterung klebt, merkt bald, wie schlecht dieser Leim hält. Spätestens um den 6. Januar löst er sich. Für dieses Festkleben hatten die alten Christen ein Wort, das aus der Werkstatt des Buchbinders stammen könnte. Der Kirchenvater Laktanz leitete «religio» von «religare» ab: zurückbinden, festmachen. Das klingt nach Fessel, meint aber das Gegenteil. Ein Blatt, das nirgends haftet, ist nicht frei, sondern lose – der erste Windstoss trägt es fort. Erst weil die eine Hälfte am Deckel sitzt, kann sich die andere bewegen. Glaube heisst in diesem Sinn, das eigene Leben an etwas zu binden, das grösser ist als die eigene Tagesform, und gerade dadurch beweglich zu bleiben. Augustinus hat das an sich selbst erlebt. Jahrelang waren seine Vorsätze fliegende Blätter. Er wusste, dass er anders leben wollte, und betete dennoch sinngemäss: Ja, Herr, aber bitte noch nicht jetzt. Fest wurde sein Vorsatz erst in einem Garten in Mailand, als er von nebenan eine Kinderstimme singen hörte: «Nimm und lies!» Er griff zur Bibel und schlug sie auf. Was dabei mit ihm geschah, hat er später in ein kurzes Gebet gefasst: «Gib, was du befiehlst, und befiehl, was du willst.» Augustinus band seinen Vorsatz nicht mehr an die eigene Willenskraft, sondern an Gott. Für das neue Jahr wünsche ich Ihnen Vorsätze, die flattern dürfen, und einen Deckel, der sie hält. Und dass Sie auf mancher leeren Seite eine Handschrift entdecken, die nicht Ihre eigene ist. Hinten im Buch hat der Vorsatz übrigens ein Gegenstück. Es heisst Nachsatz. Für Vorsätze, die nicht ganz gehalten haben, empfehle ich ein verwandtes Wort: Nachsicht."
+},
+{
+"document_region": "SO",
+"region": "Fulenbach",
+"parish": "Fulenbach",
+"place": "Kirche St. Stephan",
+"map_location": "Kirche St. Stephan, Fulenbach",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Ökum. Pastoralraumgottesdienst zur Gebetswoche der Einheit der Christinnen und Christen Kirche St. Stephan Fulenbach Musikalische Mitgestaltung des Projektchors 2027."
+},
+{
+"document_region": "SO",
+"region": "Oensingen",
+"parish": "Oensingen",
+"place": "Pfarrkirche St. Georg",
+"map_location": "Pfarrkirche St. Georg, Oensingen",
+"category": "Anderer oder ökumenischer Gottesdienst",
+"raw_text": "Ökumenischer Gottesdienst Pfarrkirche St. Georg Oensingen Mit Pfarrerin Yvonne Güetiger und Pfarrer Charles Onuegbu. Mitwirkung des ref.- und kath. Kirchenchores."
+},
+{
+"document_region": "SO",
+"region": "Subingen",
+"parish": "Subingen",
+"place": "Kontiki",
+"map_location": "Kontiki, Subingen",
+"category": "Senioren / Treffpunkt",
+"raw_text": "Ökum. Mittagstisch für Senior:innen Kontiki Subingen Wir freuen uns auf viele Mittagstisch-Gäste, die gerne in angenehmer Gesellschaft ein gutes und günstiges Mittagessen einnehmen. Anmeldung bis Freitag, 22. Januar, bei Anna Probst, 032 614 12 36."
+},
+{
+"document_region": "SO",
+"region": "Balsthal",
+"parish": "Balsthal",
+"place": "Pfarreiheim Balsthal",
+"map_location": "Pfarreiheim Balsthal, Balsthal",
+"category": "Bildung / Versammlung / Pfarreianlass",
+"raw_text": "Frauengemeinschaft – Generalversammlung Pfarreiheim Balsthal Balsthal Wir laden alle Mitglieder ganz herzlich zu unserer Generalversammlung ein."
+}
+]
